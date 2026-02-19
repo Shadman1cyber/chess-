@@ -4,16 +4,12 @@
 	SuperPawn::SuperPawn(bool is_white, std::string name)
 	    : Pawn(is_white, std::move(name)) {}
 
-	bool SuperPawn::canMove(const Board& board, std::string destination) const {
-
-	    std::string start = board.find_by_piece(symbol());
-	    if (start.empty())
-	        return false;
+	bool SuperPawn::canMove(const Board& board, const std::string& from, const std::string& destination) const {
 
 	    int direction = getColor() ? 1 : -1;
 
-	    int dc = destination[0] - start[0];
-	    int dr = destination[1] - start[1];
+	    int dc = destination[0] - from[0];
+	    int dr = destination[1] - from[1];
 
 	    Piece* target = board.get_piece(destination);
 
@@ -23,11 +19,11 @@
 
 	    // Double move from starting rank (no capture)
 	    if (dc == 0 && dr == 2 * direction) {
-	        if ((getColor() && start[1] == '2') || (!getColor() && start[1] == '7')) {
+	        if ((getColor() && from[1] == '2') || (!getColor() && from[1] == '7')) {
 
 	            std::string mid;
-	            mid += start[0];
-	            mid += start[1] + direction;
+	            mid += from[0];
+	            mid += from[1] + direction;
 
 	            if (!board.get_piece(mid) && !target)
 	                return true;

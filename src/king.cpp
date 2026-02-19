@@ -1,9 +1,8 @@
 #include "king.hpp"
 
 King::King(bool is_white,std::string name): Piece(is_white, name){}
-bool King::canMove(const Board& board, std::string destination) const {
+bool King::canMove(const Board& board, const std::string& from, const std::string& destination) const {
 
-    std::string from = board.findKing(this->getColor());
     int dc = std::abs(from[0] - destination[0]);
     int dr = std::abs(from[1] - destination[1]);
 

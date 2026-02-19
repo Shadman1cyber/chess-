@@ -9,7 +9,7 @@
 	public:
 	    SuperPawn(bool is_white, std::string name);
 
-	    bool canMove(const Board& board, std::string destination) const override;
+	    bool canMove(const Board& board, const std::string& from, const std::string& destination) const override;
 	};
 
 	#endif // SUPER_PAWN_HPP

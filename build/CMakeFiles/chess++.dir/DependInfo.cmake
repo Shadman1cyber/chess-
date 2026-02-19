@@ -17,6 +17,7 @@ set(CMAKE_DEPENDS_DEPENDENCY_FILES
   "/home/ashimashi/Desktop/chess++/chess-/src/king.cpp" "CMakeFiles/chess++.dir/src/king.cpp.o" "gcc" "CMakeFiles/chess++.dir/src/king.cpp.o.d"
   "/home/ashimashi/Desktop/chess++/chess-/src/knight.cpp" "CMakeFiles/chess++.dir/src/knight.cpp.o" "gcc" "CMakeFiles/chess++.dir/src/knight.cpp.o.d"
   "/home/ashimashi/Desktop/chess++/chess-/src/main.cpp" "CMakeFiles/chess++.dir/src/main.cpp.o" "gcc" "CMakeFiles/chess++.dir/src/main.cpp.o.d"
+  "/home/ashimashi/Desktop/chess++/chess-/src/mode.cpp" "CMakeFiles/chess++.dir/src/mode.cpp.o" "gcc" "CMakeFiles/chess++.dir/src/mode.cpp.o.d"
   "/home/ashimashi/Desktop/chess++/chess-/src/pawn.cpp" "CMakeFiles/chess++.dir/src/pawn.cpp.o" "gcc" "CMakeFiles/chess++.dir/src/pawn.cpp.o.d"
   "/home/ashimashi/Desktop/chess++/chess-/src/piece.cpp" "CMakeFiles/chess++.dir/src/piece.cpp.o" "gcc" "CMakeFiles/chess++.dir/src/piece.cpp.o.d"
   "/home/ashimashi/Desktop/chess++/chess-/src/player.cpp" "CMakeFiles/chess++.dir/src/player.cpp.o" "gcc" "CMakeFiles/chess++.dir/src/player.cpp.o.d"

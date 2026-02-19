@@ -234,12 +234,12 @@
 	            continue;
 	        }
 
-	        if (!piece->canMove(board, to)) {
+	        if (!piece->canMove(board, from, to)) {
 	            io.printMessage("Illegal move for that piece.");
 	            continue;
 	        }
 
-	        if (!is_path_clear(*piece, to)) {
+        if (!is_path_clear(*piece, to)) {
 	            io.printMessage("Path is blocked.");
 	            continue;
 	        }
@@ -403,7 +403,7 @@
 
 	        int cost = energyCostForPiece(*piece);
 
-	        if (!piece->canMove(board, to)) {
+	        if (!piece->canMove(board, from, to)) {
 	            io.printMessage("Illegal move for that piece.");
 	            continue;
 	        }
@@ -584,12 +584,12 @@
 	            continue;
 	        }
 
-	        if (!piece->canMove(board, to)) {
+	        if (!piece->canMove(board, from, to)) {
 	            io.printMessage("Illegal move for that piece.");
 	            continue;
 	        }
 
-	        if (!is_path_clear(*piece, to)) {
+        if (!is_path_clear(*piece, to)) {
 	            io.printMessage("Path is blocked.");
 	            continue;
 	        }

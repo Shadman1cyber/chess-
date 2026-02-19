@@ -9,7 +9,7 @@
 class Bishop : public Piece {
 public:
     Bishop(bool is_white,std::string name);
-    bool canMove(const Board& board, std::string destination) const override;
+    bool canMove(const Board& board, const std::string& from, const std::string& destination) const override;
 };
 
 #endif // BISHOP_HPP

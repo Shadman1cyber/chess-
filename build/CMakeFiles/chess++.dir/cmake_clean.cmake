@@ -18,6 +18,8 @@ file(REMOVE_RECURSE
   "CMakeFiles/chess++.dir/src/knight.cpp.o.d"
   "CMakeFiles/chess++.dir/src/main.cpp.o"
   "CMakeFiles/chess++.dir/src/main.cpp.o.d"
+  "CMakeFiles/chess++.dir/src/mode.cpp.o"
+  "CMakeFiles/chess++.dir/src/mode.cpp.o.d"
   "CMakeFiles/chess++.dir/src/pawn.cpp.o"
   "CMakeFiles/chess++.dir/src/pawn.cpp.o.d"
   "CMakeFiles/chess++.dir/src/piece.cpp.o"

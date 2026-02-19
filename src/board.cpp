@@ -101,7 +101,7 @@ bool Board::isSquareUnderAttack(const std::string& square, bool by_white) const 
                 if (dc <= 1 && dr <= 1 && (dc + dr > 0))
                     return true;
             } else {
-                if (p->canMove(*this, square))
+                if (p->canMove(*this, pos, square))
                     return true;
             }
         }
@@ -168,10 +168,10 @@ std::vector<std::string> Board::getLegalMoves(const std::string& from) const {
             dest += col;
             dest += row;
 
-            if (dest == from) 
+            if (dest == from)
                 continue;
 
-            if (!p->canMove(*this, dest)) 
+            if (!p->canMove(*this, from, dest))
                 continue;
 
             if (!wouldBeInCheckAfterMove(from, dest, is_white))

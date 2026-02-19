@@ -22,7 +22,7 @@
 	    return (Is_white == o.Is_white && name == o.name);
 	}
 
-	bool Piece::canMove(const Board& /*board*/, std::string /*destination*/) const {
+	bool Piece::canMove(const Board& /*board*/, const std::string& /*from*/, const std::string& /*destination*/) const {
 	    // Base piece cannot move (must override in derived classes)
 	    return false;
 	}

@@ -15,7 +15,7 @@
 	        bool getColor() const;
 	        void setColor(bool Is_white);
 	        std::string get_name(){return name;}
-	        virtual bool canMove(const Board& board, std::string destination) const;
+	        virtual bool canMove(const Board& board, const std::string& from, const std::string& destination) const;
 	        // Return the unique symbol / identifier of the piece.
 	        virtual std::string symbol() const;
 	        // Hook called when this piece is being captured on a destination square.

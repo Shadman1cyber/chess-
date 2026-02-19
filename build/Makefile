@@ -345,6 +345,30 @@ src/main.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/chess++.dir/build.make CMakeFiles/chess++.dir/src/main.cpp.s
 .PHONY : src/main.cpp.s
 
+src/mode.o: src/mode.cpp.o
+.PHONY : src/mode.o
+
+# target to build an object file
+src/mode.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/chess++.dir/build.make CMakeFiles/chess++.dir/src/mode.cpp.o
+.PHONY : src/mode.cpp.o
+
+src/mode.i: src/mode.cpp.i
+.PHONY : src/mode.i
+
+# target to preprocess a source file
+src/mode.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/chess++.dir/build.make CMakeFiles/chess++.dir/src/mode.cpp.i
+.PHONY : src/mode.cpp.i
+
+src/mode.s: src/mode.cpp.s
+.PHONY : src/mode.s
+
+# target to generate assembly for a file
+src/mode.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/chess++.dir/build.make CMakeFiles/chess++.dir/src/mode.cpp.s
+.PHONY : src/mode.cpp.s
+
 src/pawn.o: src/pawn.cpp.o
 .PHONY : src/pawn.o
 
@@ -549,6 +573,9 @@ help:
 	@echo "... src/main.o"
 	@echo "... src/main.i"
 	@echo "... src/main.s"
+	@echo "... src/mode.o"
+	@echo "... src/mode.i"
+	@echo "... src/mode.s"
 	@echo "... src/pawn.o"
 	@echo "... src/pawn.i"
 	@echo "... src/pawn.s"

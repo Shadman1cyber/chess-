@@ -7,7 +7,7 @@
 class Knight : public Piece {
     public:
         Knight(bool is_white, std::string name);
-        bool canMove(const Board& board, std::string destination) const;
+        bool canMove(const Board& board, const std::string& from, const std::string& destination) const;
 };
 
 #endif

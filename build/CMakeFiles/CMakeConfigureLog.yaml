@@ -20,6 +20,14 @@ events:
     names:
       - "uname"
     candidate_directories:
+      - "/home/ashimashi/.cache/JetBrains/acp-agents/.runtimes/node/24.13.0/npm-cache/_npx/41f6d7b756d49860/node_modules/.bin/"
+      - "/home/ashimashi/Desktop/chess++/node_modules/.bin/"
+      - "/home/ashimashi/Desktop/node_modules/.bin/"
+      - "/home/ashimashi/node_modules/.bin/"
+      - "/home/node_modules/.bin/"
+      - "/node_modules/.bin/"
+      - "/home/ashimashi/.cache/JetBrains/acp-agents/.runtimes/node/24.13.0/lib/node_modules/npm/node_modules/@npmcli/run-script/lib/node-gyp-bin/"
+      - "/home/ashimashi/.cache/JetBrains/acp-agents/.runtimes/node/24.13.0/bin/"
       - "/usr/local/sbin/"
       - "/usr/local/bin/"
       - "/usr/bin/"
@@ -27,14 +35,30 @@ events:
       - "/usr/bin/vendor_perl/"
       - "/usr/bin/core_perl/"
       - "/var/lib/snapd/snap/bin/"
-      - "/home/ashimashi/.config/Code/User/globalStorage/github.copilot-chat/debugCommand/"
+      - "/usr/lib/jvm/default/bin/"
       - "/bin/"
     searched_directories:
+      - "/home/ashimashi/.cache/JetBrains/acp-agents/.runtimes/node/24.13.0/npm-cache/_npx/41f6d7b756d49860/node_modules/.bin/uname"
+      - "/home/ashimashi/Desktop/chess++/node_modules/.bin/uname"
+      - "/home/ashimashi/Desktop/node_modules/.bin/uname"
+      - "/home/ashimashi/node_modules/.bin/uname"
+      - "/home/node_modules/.bin/uname"
+      - "/node_modules/.bin/uname"
+      - "/home/ashimashi/.cache/JetBrains/acp-agents/.runtimes/node/24.13.0/lib/node_modules/npm/node_modules/@npmcli/run-script/lib/node-gyp-bin/uname"
+      - "/home/ashimashi/.cache/JetBrains/acp-agents/.runtimes/node/24.13.0/bin/uname"
       - "/usr/local/sbin/uname"
       - "/usr/local/bin/uname"
     found: "/usr/bin/uname"
     search_context:
       ENV{PATH}:
+        - "/home/ashimashi/.cache/JetBrains/acp-agents/.runtimes/node/24.13.0/npm-cache/_npx/41f6d7b756d49860/node_modules/.bin"
+        - "/home/ashimashi/Desktop/chess++/node_modules/.bin"
+        - "/home/ashimashi/Desktop/node_modules/.bin"
+        - "/home/ashimashi/node_modules/.bin"
+        - "/home/node_modules/.bin"
+        - "/node_modules/.bin"
+        - "/home/ashimashi/.cache/JetBrains/acp-agents/.runtimes/node/24.13.0/lib/node_modules/npm/node_modules/@npmcli/run-script/lib/node-gyp-bin"
+        - "/home/ashimashi/.cache/JetBrains/acp-agents/.runtimes/node/24.13.0/bin"
         - "/usr/local/sbin"
         - "/usr/local/bin"
         - "/usr/bin"
@@ -42,14 +66,14 @@ events:
         - "/usr/bin/vendor_perl"
         - "/usr/bin/core_perl"
         - "/var/lib/snapd/snap/bin"
-        - "/home/ashimashi/.config/Code/User/globalStorage/github.copilot-chat/debugCommand"
+        - "/usr/lib/jvm/default/bin"
   -
     kind: "message-v1"
     backtrace:
       - "/usr/share/cmake/Modules/CMakeDetermineSystem.cmake:212 (message)"
       - "CMakeLists.txt:2 (project)"
     message: |
-      The system is: Linux - 6.17.9-arch1-1 - x86_64
+      The system is: Linux - 6.18.9-arch1-2 - x86_64
   -
     kind: "find-v1"
     backtrace:
@@ -71,6 +95,14 @@ events:
       - "make"
       - "smake"
     candidate_directories:
+      - "/home/ashimashi/.cache/JetBrains/acp-agents/.runtimes/node/24.13.0/npm-cache/_npx/41f6d7b756d49860/node_modules/.bin/"
+      - "/home/ashimashi/Desktop/chess++/node_modules/.bin/"
+      - "/home/ashimashi/Desktop/node_modules/.bin/"
+      - "/home/ashimashi/node_modules/.bin/"
+      - "/home/node_modules/.bin/"
+      - "/node_modules/.bin/"
+      - "/home/ashimashi/.cache/JetBrains/acp-agents/.runtimes/node/24.13.0/lib/node_modules/npm/node_modules/@npmcli/run-script/lib/node-gyp-bin/"
+      - "/home/ashimashi/.cache/JetBrains/acp-agents/.runtimes/node/24.13.0/bin/"
       - "/usr/local/sbin/"
       - "/usr/local/bin/"
       - "/usr/bin/"
@@ -78,8 +110,16 @@ events:
       - "/usr/bin/vendor_perl/"
       - "/usr/bin/core_perl/"
       - "/var/lib/snapd/snap/bin/"
-      - "/home/ashimashi/.config/Code/User/globalStorage/github.copilot-chat/debugCommand/"
+      - "/usr/lib/jvm/default/bin/"
     searched_directories:
+      - "/home/ashimashi/.cache/JetBrains/acp-agents/.runtimes/node/24.13.0/npm-cache/_npx/41f6d7b756d49860/node_modules/.bin/gmake"
+      - "/home/ashimashi/Desktop/chess++/node_modules/.bin/gmake"
+      - "/home/ashimashi/Desktop/node_modules/.bin/gmake"
+      - "/home/ashimashi/node_modules/.bin/gmake"
+      - "/home/node_modules/.bin/gmake"
+      - "/node_modules/.bin/gmake"
+      - "/home/ashimashi/.cache/JetBrains/acp-agents/.runtimes/node/24.13.0/lib/node_modules/npm/node_modules/@npmcli/run-script/lib/node-gyp-bin/gmake"
+      - "/home/ashimashi/.cache/JetBrains/acp-agents/.runtimes/node/24.13.0/bin/gmake"
       - "/usr/local/sbin/gmake"
       - "/usr/local/bin/gmake"
       - "/usr/bin/gmake"
@@ -87,12 +127,28 @@ events:
       - "/usr/bin/vendor_perl/gmake"
       - "/usr/bin/core_perl/gmake"
       - "/var/lib/snapd/snap/bin/gmake"
-      - "/home/ashimashi/.config/Code/User/globalStorage/github.copilot-chat/debugCommand/gmake"
+      - "/usr/lib/jvm/default/bin/gmake"
+      - "/home/ashimashi/.cache/JetBrains/acp-agents/.runtimes/node/24.13.0/npm-cache/_npx/41f6d7b756d49860/node_modules/.bin/make"
+      - "/home/ashimashi/Desktop/chess++/node_modules/.bin/make"
+      - "/home/ashimashi/Desktop/node_modules/.bin/make"
+      - "/home/ashimashi/node_modules/.bin/make"
+      - "/home/node_modules/.bin/make"
+      - "/node_modules/.bin/make"
+      - "/home/ashimashi/.cache/JetBrains/acp-agents/.runtimes/node/24.13.0/lib/node_modules/npm/node_modules/@npmcli/run-script/lib/node-gyp-bin/make"
+      - "/home/ashimashi/.cache/JetBrains/acp-agents/.runtimes/node/24.13.0/bin/make"
       - "/usr/local/sbin/make"
       - "/usr/local/bin/make"
     found: "/usr/bin/make"
     search_context:
       ENV{PATH}:
+        - "/home/ashimashi/.cache/JetBrains/acp-agents/.runtimes/node/24.13.0/npm-cache/_npx/41f6d7b756d49860/node_modules/.bin"
+        - "/home/ashimashi/Desktop/chess++/node_modules/.bin"
+        - "/home/ashimashi/Desktop/node_modules/.bin"
+        - "/home/ashimashi/node_modules/.bin"
+        - "/home/node_modules/.bin"
+        - "/node_modules/.bin"
+        - "/home/ashimashi/.cache/JetBrains/acp-agents/.runtimes/node/24.13.0/lib/node_modules/npm/node_modules/@npmcli/run-script/lib/node-gyp-bin"
+        - "/home/ashimashi/.cache/JetBrains/acp-agents/.runtimes/node/24.13.0/bin"
         - "/usr/local/sbin"
         - "/usr/local/bin"
         - "/usr/bin"
@@ -100,7 +156,7 @@ events:
         - "/usr/bin/vendor_perl"
         - "/usr/bin/core_perl"
         - "/var/lib/snapd/snap/bin"
-        - "/home/ashimashi/.config/Code/User/globalStorage/github.copilot-chat/debugCommand"
+        - "/usr/lib/jvm/default/bin"
   -
     kind: "find-v1"
     backtrace:
@@ -127,6 +183,14 @@ events:
       - "icx"
       - "clang"
     candidate_directories:
+      - "/home/ashimashi/.cache/JetBrains/acp-agents/.runtimes/node/24.13.0/npm-cache/_npx/41f6d7b756d49860/node_modules/.bin/"
+      - "/home/ashimashi/Desktop/chess++/node_modules/.bin/"
+      - "/home/ashimashi/Desktop/node_modules/.bin/"
+      - "/home/ashimashi/node_modules/.bin/"
+      - "/home/node_modules/.bin/"
+      - "/node_modules/.bin/"
+      - "/home/ashimashi/.cache/JetBrains/acp-agents/.runtimes/node/24.13.0/lib/node_modules/npm/node_modules/@npmcli/run-script/lib/node-gyp-bin/"
+      - "/home/ashimashi/.cache/JetBrains/acp-agents/.runtimes/node/24.13.0/bin/"
       - "/usr/local/sbin/"
       - "/usr/local/bin/"
       - "/usr/bin/"
@@ -134,13 +198,29 @@ events:
       - "/usr/bin/vendor_perl/"
       - "/usr/bin/core_perl/"
       - "/var/lib/snapd/snap/bin/"
-      - "/home/ashimashi/.config/Code/User/globalStorage/github.copilot-chat/debugCommand/"
+      - "/usr/lib/jvm/default/bin/"
     searched_directories:
+      - "/home/ashimashi/.cache/JetBrains/acp-agents/.runtimes/node/24.13.0/npm-cache/_npx/41f6d7b756d49860/node_modules/.bin/cc"
+      - "/home/ashimashi/Desktop/chess++/node_modules/.bin/cc"
+      - "/home/ashimashi/Desktop/node_modules/.bin/cc"
+      - "/home/ashimashi/node_modules/.bin/cc"
+      - "/home/node_modules/.bin/cc"
+      - "/node_modules/.bin/cc"
+      - "/home/ashimashi/.cache/JetBrains/acp-agents/.runtimes/node/24.13.0/lib/node_modules/npm/node_modules/@npmcli/run-script/lib/node-gyp-bin/cc"
+      - "/home/ashimashi/.cache/JetBrains/acp-agents/.runtimes/node/24.13.0/bin/cc"
       - "/usr/local/sbin/cc"
       - "/usr/local/bin/cc"
     found: "/usr/bin/cc"
     search_context:
       ENV{PATH}:
+        - "/home/ashimashi/.cache/JetBrains/acp-agents/.runtimes/node/24.13.0/npm-cache/_npx/41f6d7b756d49860/node_modules/.bin"
+        - "/home/ashimashi/Desktop/chess++/node_modules/.bin"
+        - "/home/ashimashi/Desktop/node_modules/.bin"
+        - "/home/ashimashi/node_modules/.bin"
+        - "/home/node_modules/.bin"
+        - "/node_modules/.bin"
+        - "/home/ashimashi/.cache/JetBrains/acp-agents/.runtimes/node/24.13.0/lib/node_modules/npm/node_modules/@npmcli/run-script/lib/node-gyp-bin"
+        - "/home/ashimashi/.cache/JetBrains/acp-agents/.runtimes/node/24.13.0/bin"
         - "/usr/local/sbin"
         - "/usr/local/bin"
         - "/usr/bin"
@@ -148,7 +228,7 @@ events:
         - "/usr/bin/vendor_perl"
         - "/usr/bin/core_perl"
         - "/var/lib/snapd/snap/bin"
-        - "/home/ashimashi/.config/Code/User/globalStorage/github.copilot-chat/debugCommand"
+        - "/usr/lib/jvm/default/bin"
   -
     kind: "find-v1"
     backtrace:
@@ -176,6 +256,14 @@ events:
     found: "/usr/share/cmake/Modules/CMakeCCompilerId.c.in"
     search_context:
       ENV{PATH}:
+        - "/home/ashimashi/.cache/JetBrains/acp-agents/.runtimes/node/24.13.0/npm-cache/_npx/41f6d7b756d49860/node_modules/.bin"
+        - "/home/ashimashi/Desktop/chess++/node_modules/.bin"
+        - "/home/ashimashi/Desktop/node_modules/.bin"
+        - "/home/ashimashi/node_modules/.bin"
+        - "/home/node_modules/.bin"
+        - "/node_modules/.bin"
+        - "/home/ashimashi/.cache/JetBrains/acp-agents/.runtimes/node/24.13.0/lib/node_modules/npm/node_modules/@npmcli/run-script/lib/node-gyp-bin"
+        - "/home/ashimashi/.cache/JetBrains/acp-agents/.runtimes/node/24.13.0/bin"
         - "/usr/local/sbin"
         - "/usr/local/bin"
         - "/usr/bin"
@@ -183,7 +271,7 @@ events:
         - "/usr/bin/vendor_perl"
         - "/usr/bin/core_perl"
         - "/var/lib/snapd/snap/bin"
-        - "/home/ashimashi/.config/Code/User/globalStorage/github.copilot-chat/debugCommand"
+        - "/usr/lib/jvm/default/bin"
   -
     kind: "message-v1"
     backtrace:
@@ -204,7 +292,7 @@ events:
       Compilation of the C compiler identification source "CMakeCCompilerId.c" produced "a.out"
       
       The C compiler identification is GNU, found in:
-        /home/ashimashi/Desktop/chess++/chess-/build/CMakeFiles/4.2.0/CompilerIdC/a.out
+        /home/ashimashi/Desktop/chess++/chess-/build/CMakeFiles/4.2.3/CompilerIdC/a.out
       
   -
     kind: "find-v1"
@@ -227,16 +315,32 @@ events:
       - "ar"
     candidate_directories:
       - "/usr/bin/"
+      - "/home/ashimashi/.cache/JetBrains/acp-agents/.runtimes/node/24.13.0/npm-cache/_npx/41f6d7b756d49860/node_modules/.bin/"
+      - "/home/ashimashi/Desktop/chess++/node_modules/.bin/"
+      - "/home/ashimashi/Desktop/node_modules/.bin/"
+      - "/home/ashimashi/node_modules/.bin/"
+      - "/home/node_modules/.bin/"
+      - "/node_modules/.bin/"
+      - "/home/ashimashi/.cache/JetBrains/acp-agents/.runtimes/node/24.13.0/lib/node_modules/npm/node_modules/@npmcli/run-script/lib/node-gyp-bin/"
+      - "/home/ashimashi/.cache/JetBrains/acp-agents/.runtimes/node/24.13.0/bin/"
       - "/usr/local/sbin/"
       - "/usr/local/bin/"
       - "/usr/bin/site_perl/"
       - "/usr/bin/vendor_perl/"
       - "/usr/bin/core_perl/"
       - "/var/lib/snapd/snap/bin/"
-      - "/home/ashimashi/.config/Code/User/globalStorage/github.copilot-chat/debugCommand/"
+      - "/usr/lib/jvm/default/bin/"
     found: "/usr/bin/ar"
     search_context:
       ENV{PATH}:
+        - "/home/ashimashi/.cache/JetBrains/acp-agents/.runtimes/node/24.13.0/npm-cache/_npx/41f6d7b756d49860/node_modules/.bin"
+        - "/home/ashimashi/Desktop/chess++/node_modules/.bin"
+        - "/home/ashimashi/Desktop/node_modules/.bin"
+        - "/home/ashimashi/node_modules/.bin"
+        - "/home/node_modules/.bin"
+        - "/node_modules/.bin"
+        - "/home/ashimashi/.cache/JetBrains/acp-agents/.runtimes/node/24.13.0/lib/node_modules/npm/node_modules/@npmcli/run-script/lib/node-gyp-bin"
+        - "/home/ashimashi/.cache/JetBrains/acp-agents/.runtimes/node/24.13.0/bin"
         - "/usr/local/sbin"
         - "/usr/local/bin"
         - "/usr/bin"
@@ -244,7 +348,7 @@ events:
         - "/usr/bin/vendor_perl"
         - "/usr/bin/core_perl"
         - "/var/lib/snapd/snap/bin"
-        - "/home/ashimashi/.config/Code/User/globalStorage/github.copilot-chat/debugCommand"
+        - "/usr/lib/jvm/default/bin"
   -
     kind: "find-v1"
     backtrace:
@@ -266,16 +370,32 @@ events:
       - "ranlib"
     candidate_directories:
       - "/usr/bin/"
+      - "/home/ashimashi/.cache/JetBrains/acp-agents/.runtimes/node/24.13.0/npm-cache/_npx/41f6d7b756d49860/node_modules/.bin/"
+      - "/home/ashimashi/Desktop/chess++/node_modules/.bin/"
+      - "/home/ashimashi/Desktop/node_modules/.bin/"
+      - "/home/ashimashi/node_modules/.bin/"
+      - "/home/node_modules/.bin/"
+      - "/node_modules/.bin/"
+      - "/home/ashimashi/.cache/JetBrains/acp-agents/.runtimes/node/24.13.0/lib/node_modules/npm/node_modules/@npmcli/run-script/lib/node-gyp-bin/"
+      - "/home/ashimashi/.cache/JetBrains/acp-agents/.runtimes/node/24.13.0/bin/"
       - "/usr/local/sbin/"
       - "/usr/local/bin/"
       - "/usr/bin/site_perl/"
       - "/usr/bin/vendor_perl/"
       - "/usr/bin/core_perl/"
       - "/var/lib/snapd/snap/bin/"
-      - "/home/ashimashi/.config/Code/User/globalStorage/github.copilot-chat/debugCommand/"
+      - "/usr/lib/jvm/default/bin/"
     found: "/usr/bin/ranlib"
     search_context:
       ENV{PATH}:
+        - "/home/ashimashi/.cache/JetBrains/acp-agents/.runtimes/node/24.13.0/npm-cache/_npx/41f6d7b756d49860/node_modules/.bin"
+        - "/home/ashimashi/Desktop/chess++/node_modules/.bin"
+        - "/home/ashimashi/Desktop/node_modules/.bin"
+        - "/home/ashimashi/node_modules/.bin"
+        - "/home/node_modules/.bin"
+        - "/node_modules/.bin"
+        - "/home/ashimashi/.cache/JetBrains/acp-agents/.runtimes/node/24.13.0/lib/node_modules/npm/node_modules/@npmcli/run-script/lib/node-gyp-bin"
+        - "/home/ashimashi/.cache/JetBrains/acp-agents/.runtimes/node/24.13.0/bin"
         - "/usr/local/sbin"
         - "/usr/local/bin"
         - "/usr/bin"
@@ -283,7 +403,7 @@ events:
         - "/usr/bin/vendor_perl"
         - "/usr/bin/core_perl"
         - "/var/lib/snapd/snap/bin"
-        - "/home/ashimashi/.config/Code/User/globalStorage/github.copilot-chat/debugCommand"
+        - "/usr/lib/jvm/default/bin"
   -
     kind: "find-v1"
     backtrace:
@@ -305,16 +425,32 @@ events:
       - "strip"
     candidate_directories:
       - "/usr/bin/"
+      - "/home/ashimashi/.cache/JetBrains/acp-agents/.runtimes/node/24.13.0/npm-cache/_npx/41f6d7b756d49860/node_modules/.bin/"
+      - "/home/ashimashi/Desktop/chess++/node_modules/.bin/"
+      - "/home/ashimashi/Desktop/node_modules/.bin/"
+      - "/home/ashimashi/node_modules/.bin/"
+      - "/home/node_modules/.bin/"
+      - "/node_modules/.bin/"
+      - "/home/ashimashi/.cache/JetBrains/acp-agents/.runtimes/node/24.13.0/lib/node_modules/npm/node_modules/@npmcli/run-script/lib/node-gyp-bin/"
+      - "/home/ashimashi/.cache/JetBrains/acp-agents/.runtimes/node/24.13.0/bin/"
       - "/usr/local/sbin/"
       - "/usr/local/bin/"
       - "/usr/bin/site_perl/"
       - "/usr/bin/vendor_perl/"
       - "/usr/bin/core_perl/"
       - "/var/lib/snapd/snap/bin/"
-      - "/home/ashimashi/.config/Code/User/globalStorage/github.copilot-chat/debugCommand/"
+      - "/usr/lib/jvm/default/bin/"
     found: "/usr/bin/strip"
     search_context:
       ENV{PATH}:
+        - "/home/ashimashi/.cache/JetBrains/acp-agents/.runtimes/node/24.13.0/npm-cache/_npx/41f6d7b756d49860/node_modules/.bin"
+        - "/home/ashimashi/Desktop/chess++/node_modules/.bin"
+        - "/home/ashimashi/Desktop/node_modules/.bin"
+        - "/home/ashimashi/node_modules/.bin"
+        - "/home/node_modules/.bin"
+        - "/node_modules/.bin"
+        - "/home/ashimashi/.cache/JetBrains/acp-agents/.runtimes/node/24.13.0/lib/node_modules/npm/node_modules/@npmcli/run-script/lib/node-gyp-bin"
+        - "/home/ashimashi/.cache/JetBrains/acp-agents/.runtimes/node/24.13.0/bin"
         - "/usr/local/sbin"
         - "/usr/local/bin"
         - "/usr/bin"
@@ -322,7 +458,7 @@ events:
         - "/usr/bin/vendor_perl"
         - "/usr/bin/core_perl"
         - "/var/lib/snapd/snap/bin"
-        - "/home/ashimashi/.config/Code/User/globalStorage/github.copilot-chat/debugCommand"
+        - "/usr/lib/jvm/default/bin"
   -
     kind: "find-v1"
     backtrace:
@@ -344,16 +480,32 @@ events:
       - "ld"
     candidate_directories:
       - "/usr/bin/"
+      - "/home/ashimashi/.cache/JetBrains/acp-agents/.runtimes/node/24.13.0/npm-cache/_npx/41f6d7b756d49860/node_modules/.bin/"
+      - "/home/ashimashi/Desktop/chess++/node_modules/.bin/"
+      - "/home/ashimashi/Desktop/node_modules/.bin/"
+      - "/home/ashimashi/node_modules/.bin/"
+      - "/home/node_modules/.bin/"
+      - "/node_modules/.bin/"
+      - "/home/ashimashi/.cache/JetBrains/acp-agents/.runtimes/node/24.13.0/lib/node_modules/npm/node_modules/@npmcli/run-script/lib/node-gyp-bin/"
+      - "/home/ashimashi/.cache/JetBrains/acp-agents/.runtimes/node/24.13.0/bin/"
       - "/usr/local/sbin/"
       - "/usr/local/bin/"
       - "/usr/bin/site_perl/"
       - "/usr/bin/vendor_perl/"
       - "/usr/bin/core_perl/"
       - "/var/lib/snapd/snap/bin/"
-      - "/home/ashimashi/.config/Code/User/globalStorage/github.copilot-chat/debugCommand/"
+      - "/usr/lib/jvm/default/bin/"
     found: "/usr/bin/ld"
     search_context:
       ENV{PATH}:
+        - "/home/ashimashi/.cache/JetBrains/acp-agents/.runtimes/node/24.13.0/npm-cache/_npx/41f6d7b756d49860/node_modules/.bin"
+        - "/home/ashimashi/Desktop/chess++/node_modules/.bin"
+        - "/home/ashimashi/Desktop/node_modules/.bin"
+        - "/home/ashimashi/node_modules/.bin"
+        - "/home/node_modules/.bin"
+        - "/node_modules/.bin"
+        - "/home/ashimashi/.cache/JetBrains/acp-agents/.runtimes/node/24.13.0/lib/node_modules/npm/node_modules/@npmcli/run-script/lib/node-gyp-bin"
+        - "/home/ashimashi/.cache/JetBrains/acp-agents/.runtimes/node/24.13.0/bin"
         - "/usr/local/sbin"
         - "/usr/local/bin"
         - "/usr/bin"
@@ -361,7 +513,7 @@ events:
         - "/usr/bin/vendor_perl"
         - "/usr/bin/core_perl"
         - "/var/lib/snapd/snap/bin"
-        - "/home/ashimashi/.config/Code/User/globalStorage/github.copilot-chat/debugCommand"
+        - "/usr/lib/jvm/default/bin"
   -
     kind: "find-v1"
     backtrace:
@@ -383,16 +535,32 @@ events:
       - "nm"
     candidate_directories:
       - "/usr/bin/"
+      - "/home/ashimashi/.cache/JetBrains/acp-agents/.runtimes/node/24.13.0/npm-cache/_npx/41f6d7b756d49860/node_modules/.bin/"
+      - "/home/ashimashi/Desktop/chess++/node_modules/.bin/"
+      - "/home/ashimashi/Desktop/node_modules/.bin/"
+      - "/home/ashimashi/node_modules/.bin/"
+      - "/home/node_modules/.bin/"
+      - "/node_modules/.bin/"
+      - "/home/ashimashi/.cache/JetBrains/acp-agents/.runtimes/node/24.13.0/lib/node_modules/npm/node_modules/@npmcli/run-script/lib/node-gyp-bin/"
+      - "/home/ashimashi/.cache/JetBrains/acp-agents/.runtimes/node/24.13.0/bin/"
       - "/usr/local/sbin/"
       - "/usr/local/bin/"
       - "/usr/bin/site_perl/"
       - "/usr/bin/vendor_perl/"
       - "/usr/bin/core_perl/"
       - "/var/lib/snapd/snap/bin/"
-      - "/home/ashimashi/.config/Code/User/globalStorage/github.copilot-chat/debugCommand/"
+      - "/usr/lib/jvm/default/bin/"
     found: "/usr/bin/nm"
     search_context:
       ENV{PATH}:
+        - "/home/ashimashi/.cache/JetBrains/acp-agents/.runtimes/node/24.13.0/npm-cache/_npx/41f6d7b756d49860/node_modules/.bin"
+        - "/home/ashimashi/Desktop/chess++/node_modules/.bin"
+        - "/home/ashimashi/Desktop/node_modules/.bin"
+        - "/home/ashimashi/node_modules/.bin"
+        - "/home/node_modules/.bin"
+        - "/node_modules/.bin"
+        - "/home/ashimashi/.cache/JetBrains/acp-agents/.runtimes/node/24.13.0/lib/node_modules/npm/node_modules/@npmcli/run-script/lib/node-gyp-bin"
+        - "/home/ashimashi/.cache/JetBrains/acp-agents/.runtimes/node/24.13.0/bin"
         - "/usr/local/sbin"
         - "/usr/local/bin"
         - "/usr/bin"
@@ -400,7 +568,7 @@ events:
         - "/usr/bin/vendor_perl"
         - "/usr/bin/core_perl"
         - "/var/lib/snapd/snap/bin"
-        - "/home/ashimashi/.config/Code/User/globalStorage/github.copilot-chat/debugCommand"
+        - "/usr/lib/jvm/default/bin"
   -
     kind: "find-v1"
     backtrace:
@@ -422,16 +590,32 @@ events:
       - "objdump"
     candidate_directories:
       - "/usr/bin/"
+      - "/home/ashimashi/.cache/JetBrains/acp-agents/.runtimes/node/24.13.0/npm-cache/_npx/41f6d7b756d49860/node_modules/.bin/"
+      - "/home/ashimashi/Desktop/chess++/node_modules/.bin/"
+      - "/home/ashimashi/Desktop/node_modules/.bin/"
+      - "/home/ashimashi/node_modules/.bin/"
+      - "/home/node_modules/.bin/"
+      - "/node_modules/.bin/"
+      - "/home/ashimashi/.cache/JetBrains/acp-agents/.runtimes/node/24.13.0/lib/node_modules/npm/node_modules/@npmcli/run-script/lib/node-gyp-bin/"
+      - "/home/ashimashi/.cache/JetBrains/acp-agents/.runtimes/node/24.13.0/bin/"
       - "/usr/local/sbin/"
       - "/usr/local/bin/"
       - "/usr/bin/site_perl/"
       - "/usr/bin/vendor_perl/"
       - "/usr/bin/core_perl/"
       - "/var/lib/snapd/snap/bin/"
-      - "/home/ashimashi/.config/Code/User/globalStorage/github.copilot-chat/debugCommand/"
+      - "/usr/lib/jvm/default/bin/"
     found: "/usr/bin/objdump"
     search_context:
       ENV{PATH}:
+        - "/home/ashimashi/.cache/JetBrains/acp-agents/.runtimes/node/24.13.0/npm-cache/_npx/41f6d7b756d49860/node_modules/.bin"
+        - "/home/ashimashi/Desktop/chess++/node_modules/.bin"
+        - "/home/ashimashi/Desktop/node_modules/.bin"
+        - "/home/ashimashi/node_modules/.bin"
+        - "/home/node_modules/.bin"
+        - "/node_modules/.bin"
+        - "/home/ashimashi/.cache/JetBrains/acp-agents/.runtimes/node/24.13.0/lib/node_modules/npm/node_modules/@npmcli/run-script/lib/node-gyp-bin"
+        - "/home/ashimashi/.cache/JetBrains/acp-agents/.runtimes/node/24.13.0/bin"
         - "/usr/local/sbin"
         - "/usr/local/bin"
         - "/usr/bin"
@@ -439,7 +623,7 @@ events:
         - "/usr/bin/vendor_perl"
         - "/usr/bin/core_perl"
         - "/var/lib/snapd/snap/bin"
-        - "/home/ashimashi/.config/Code/User/globalStorage/github.copilot-chat/debugCommand"
+        - "/usr/lib/jvm/default/bin"
   -
     kind: "find-v1"
     backtrace:
@@ -461,16 +645,32 @@ events:
       - "objcopy"
     candidate_directories:
       - "/usr/bin/"
+      - "/home/ashimashi/.cache/JetBrains/acp-agents/.runtimes/node/24.13.0/npm-cache/_npx/41f6d7b756d49860/node_modules/.bin/"
+      - "/home/ashimashi/Desktop/chess++/node_modules/.bin/"
+      - "/home/ashimashi/Desktop/node_modules/.bin/"
+      - "/home/ashimashi/node_modules/.bin/"
+      - "/home/node_modules/.bin/"
+      - "/node_modules/.bin/"
+      - "/home/ashimashi/.cache/JetBrains/acp-agents/.runtimes/node/24.13.0/lib/node_modules/npm/node_modules/@npmcli/run-script/lib/node-gyp-bin/"
+      - "/home/ashimashi/.cache/JetBrains/acp-agents/.runtimes/node/24.13.0/bin/"
       - "/usr/local/sbin/"
       - "/usr/local/bin/"
       - "/usr/bin/site_perl/"
       - "/usr/bin/vendor_perl/"
       - "/usr/bin/core_perl/"
       - "/var/lib/snapd/snap/bin/"
-      - "/home/ashimashi/.config/Code/User/globalStorage/github.copilot-chat/debugCommand/"
+      - "/usr/lib/jvm/default/bin/"
     found: "/usr/bin/objcopy"
     search_context:
       ENV{PATH}:
+        - "/home/ashimashi/.cache/JetBrains/acp-agents/.runtimes/node/24.13.0/npm-cache/_npx/41f6d7b756d49860/node_modules/.bin"
+        - "/home/ashimashi/Desktop/chess++/node_modules/.bin"
+        - "/home/ashimashi/Desktop/node_modules/.bin"
+        - "/home/ashimashi/node_modules/.bin"
+        - "/home/node_modules/.bin"
+        - "/node_modules/.bin"
+        - "/home/ashimashi/.cache/JetBrains/acp-agents/.runtimes/node/24.13.0/lib/node_modules/npm/node_modules/@npmcli/run-script/lib/node-gyp-bin"
+        - "/home/ashimashi/.cache/JetBrains/acp-agents/.runtimes/node/24.13.0/bin"
         - "/usr/local/sbin"
         - "/usr/local/bin"
         - "/usr/bin"
@@ -478,7 +678,7 @@ events:
         - "/usr/bin/vendor_perl"
         - "/usr/bin/core_perl"
         - "/var/lib/snapd/snap/bin"
-        - "/home/ashimashi/.config/Code/User/globalStorage/github.copilot-chat/debugCommand"
+        - "/usr/lib/jvm/default/bin"
   -
     kind: "find-v1"
     backtrace:
@@ -500,16 +700,32 @@ events:
       - "readelf"
     candidate_directories:
       - "/usr/bin/"
+      - "/home/ashimashi/.cache/JetBrains/acp-agents/.runtimes/node/24.13.0/npm-cache/_npx/41f6d7b756d49860/node_modules/.bin/"
+      - "/home/ashimashi/Desktop/chess++/node_modules/.bin/"
+      - "/home/ashimashi/Desktop/node_modules/.bin/"
+      - "/home/ashimashi/node_modules/.bin/"
+      - "/home/node_modules/.bin/"
+      - "/node_modules/.bin/"
+      - "/home/ashimashi/.cache/JetBrains/acp-agents/.runtimes/node/24.13.0/lib/node_modules/npm/node_modules/@npmcli/run-script/lib/node-gyp-bin/"
+      - "/home/ashimashi/.cache/JetBrains/acp-agents/.runtimes/node/24.13.0/bin/"
       - "/usr/local/sbin/"
       - "/usr/local/bin/"
       - "/usr/bin/site_perl/"
       - "/usr/bin/vendor_perl/"
       - "/usr/bin/core_perl/"
       - "/var/lib/snapd/snap/bin/"
-      - "/home/ashimashi/.config/Code/User/globalStorage/github.copilot-chat/debugCommand/"
+      - "/usr/lib/jvm/default/bin/"
     found: "/usr/bin/readelf"
     search_context:
       ENV{PATH}:
+        - "/home/ashimashi/.cache/JetBrains/acp-agents/.runtimes/node/24.13.0/npm-cache/_npx/41f6d7b756d49860/node_modules/.bin"
+        - "/home/ashimashi/Desktop/chess++/node_modules/.bin"
+        - "/home/ashimashi/Desktop/node_modules/.bin"
+        - "/home/ashimashi/node_modules/.bin"
+        - "/home/node_modules/.bin"
+        - "/node_modules/.bin"
+        - "/home/ashimashi/.cache/JetBrains/acp-agents/.runtimes/node/24.13.0/lib/node_modules/npm/node_modules/@npmcli/run-script/lib/node-gyp-bin"
+        - "/home/ashimashi/.cache/JetBrains/acp-agents/.runtimes/node/24.13.0/bin"
         - "/usr/local/sbin"
         - "/usr/local/bin"
         - "/usr/bin"
@@ -517,7 +733,7 @@ events:
         - "/usr/bin/vendor_perl"
         - "/usr/bin/core_perl"
         - "/var/lib/snapd/snap/bin"
-        - "/home/ashimashi/.config/Code/User/globalStorage/github.copilot-chat/debugCommand"
+        - "/usr/lib/jvm/default/bin"
   -
     kind: "find-v1"
     backtrace:
@@ -539,25 +755,49 @@ events:
       - "dlltool"
     candidate_directories:
       - "/usr/bin/"
+      - "/home/ashimashi/.cache/JetBrains/acp-agents/.runtimes/node/24.13.0/npm-cache/_npx/41f6d7b756d49860/node_modules/.bin/"
+      - "/home/ashimashi/Desktop/chess++/node_modules/.bin/"
+      - "/home/ashimashi/Desktop/node_modules/.bin/"
+      - "/home/ashimashi/node_modules/.bin/"
+      - "/home/node_modules/.bin/"
+      - "/node_modules/.bin/"
+      - "/home/ashimashi/.cache/JetBrains/acp-agents/.runtimes/node/24.13.0/lib/node_modules/npm/node_modules/@npmcli/run-script/lib/node-gyp-bin/"
+      - "/home/ashimashi/.cache/JetBrains/acp-agents/.runtimes/node/24.13.0/bin/"
       - "/usr/local/sbin/"
       - "/usr/local/bin/"
       - "/usr/bin/site_perl/"
       - "/usr/bin/vendor_perl/"
       - "/usr/bin/core_perl/"
       - "/var/lib/snapd/snap/bin/"
-      - "/home/ashimashi/.config/Code/User/globalStorage/github.copilot-chat/debugCommand/"
+      - "/usr/lib/jvm/default/bin/"
     searched_directories:
       - "/usr/bin/dlltool"
+      - "/home/ashimashi/.cache/JetBrains/acp-agents/.runtimes/node/24.13.0/npm-cache/_npx/41f6d7b756d49860/node_modules/.bin/dlltool"
+      - "/home/ashimashi/Desktop/chess++/node_modules/.bin/dlltool"
+      - "/home/ashimashi/Desktop/node_modules/.bin/dlltool"
+      - "/home/ashimashi/node_modules/.bin/dlltool"
+      - "/home/node_modules/.bin/dlltool"
+      - "/node_modules/.bin/dlltool"
+      - "/home/ashimashi/.cache/JetBrains/acp-agents/.runtimes/node/24.13.0/lib/node_modules/npm/node_modules/@npmcli/run-script/lib/node-gyp-bin/dlltool"
+      - "/home/ashimashi/.cache/JetBrains/acp-agents/.runtimes/node/24.13.0/bin/dlltool"
       - "/usr/local/sbin/dlltool"
       - "/usr/local/bin/dlltool"
       - "/usr/bin/site_perl/dlltool"
       - "/usr/bin/vendor_perl/dlltool"
       - "/usr/bin/core_perl/dlltool"
       - "/var/lib/snapd/snap/bin/dlltool"
-      - "/home/ashimashi/.config/Code/User/globalStorage/github.copilot-chat/debugCommand/dlltool"
+      - "/usr/lib/jvm/default/bin/dlltool"
     found: false
     search_context:
       ENV{PATH}:
+        - "/home/ashimashi/.cache/JetBrains/acp-agents/.runtimes/node/24.13.0/npm-cache/_npx/41f6d7b756d49860/node_modules/.bin"
+        - "/home/ashimashi/Desktop/chess++/node_modules/.bin"
+        - "/home/ashimashi/Desktop/node_modules/.bin"
+        - "/home/ashimashi/node_modules/.bin"
+        - "/home/node_modules/.bin"
+        - "/node_modules/.bin"
+        - "/home/ashimashi/.cache/JetBrains/acp-agents/.runtimes/node/24.13.0/lib/node_modules/npm/node_modules/@npmcli/run-script/lib/node-gyp-bin"
+        - "/home/ashimashi/.cache/JetBrains/acp-agents/.runtimes/node/24.13.0/bin"
         - "/usr/local/sbin"
         - "/usr/local/bin"
         - "/usr/bin"
@@ -565,7 +805,7 @@ events:
         - "/usr/bin/vendor_perl"
         - "/usr/bin/core_perl"
         - "/var/lib/snapd/snap/bin"
-        - "/home/ashimashi/.config/Code/User/globalStorage/github.copilot-chat/debugCommand"
+        - "/usr/lib/jvm/default/bin"
   -
     kind: "find-v1"
     backtrace:
@@ -587,16 +827,32 @@ events:
       - "addr2line"
     candidate_directories:
       - "/usr/bin/"
+      - "/home/ashimashi/.cache/JetBrains/acp-agents/.runtimes/node/24.13.0/npm-cache/_npx/41f6d7b756d49860/node_modules/.bin/"
+      - "/home/ashimashi/Desktop/chess++/node_modules/.bin/"
+      - "/home/ashimashi/Desktop/node_modules/.bin/"
+      - "/home/ashimashi/node_modules/.bin/"
+      - "/home/node_modules/.bin/"
+      - "/node_modules/.bin/"
+      - "/home/ashimashi/.cache/JetBrains/acp-agents/.runtimes/node/24.13.0/lib/node_modules/npm/node_modules/@npmcli/run-script/lib/node-gyp-bin/"
+      - "/home/ashimashi/.cache/JetBrains/acp-agents/.runtimes/node/24.13.0/bin/"
       - "/usr/local/sbin/"
       - "/usr/local/bin/"
       - "/usr/bin/site_perl/"
       - "/usr/bin/vendor_perl/"
       - "/usr/bin/core_perl/"
       - "/var/lib/snapd/snap/bin/"
-      - "/home/ashimashi/.config/Code/User/globalStorage/github.copilot-chat/debugCommand/"
+      - "/usr/lib/jvm/default/bin/"
     found: "/usr/bin/addr2line"
     search_context:
       ENV{PATH}:
+        - "/home/ashimashi/.cache/JetBrains/acp-agents/.runtimes/node/24.13.0/npm-cache/_npx/41f6d7b756d49860/node_modules/.bin"
+        - "/home/ashimashi/Desktop/chess++/node_modules/.bin"
+        - "/home/ashimashi/Desktop/node_modules/.bin"
+        - "/home/ashimashi/node_modules/.bin"
+        - "/home/node_modules/.bin"
+        - "/node_modules/.bin"
+        - "/home/ashimashi/.cache/JetBrains/acp-agents/.runtimes/node/24.13.0/lib/node_modules/npm/node_modules/@npmcli/run-script/lib/node-gyp-bin"
+        - "/home/ashimashi/.cache/JetBrains/acp-agents/.runtimes/node/24.13.0/bin"
         - "/usr/local/sbin"
         - "/usr/local/bin"
         - "/usr/bin"
@@ -604,7 +860,7 @@ events:
         - "/usr/bin/vendor_perl"
         - "/usr/bin/core_perl"
         - "/var/lib/snapd/snap/bin"
-        - "/home/ashimashi/.config/Code/User/globalStorage/github.copilot-chat/debugCommand"
+        - "/usr/lib/jvm/default/bin"
   -
     kind: "find-v1"
     backtrace:
@@ -626,25 +882,49 @@ events:
       - "tapi"
     candidate_directories:
       - "/usr/bin/"
+      - "/home/ashimashi/.cache/JetBrains/acp-agents/.runtimes/node/24.13.0/npm-cache/_npx/41f6d7b756d49860/node_modules/.bin/"
+      - "/home/ashimashi/Desktop/chess++/node_modules/.bin/"
+      - "/home/ashimashi/Desktop/node_modules/.bin/"
+      - "/home/ashimashi/node_modules/.bin/"
+      - "/home/node_modules/.bin/"
+      - "/node_modules/.bin/"
+      - "/home/ashimashi/.cache/JetBrains/acp-agents/.runtimes/node/24.13.0/lib/node_modules/npm/node_modules/@npmcli/run-script/lib/node-gyp-bin/"
+      - "/home/ashimashi/.cache/JetBrains/acp-agents/.runtimes/node/24.13.0/bin/"
       - "/usr/local/sbin/"
       - "/usr/local/bin/"
       - "/usr/bin/site_perl/"
       - "/usr/bin/vendor_perl/"
       - "/usr/bin/core_perl/"
       - "/var/lib/snapd/snap/bin/"
-      - "/home/ashimashi/.config/Code/User/globalStorage/github.copilot-chat/debugCommand/"
+      - "/usr/lib/jvm/default/bin/"
     searched_directories:
       - "/usr/bin/tapi"
+      - "/home/ashimashi/.cache/JetBrains/acp-agents/.runtimes/node/24.13.0/npm-cache/_npx/41f6d7b756d49860/node_modules/.bin/tapi"
+      - "/home/ashimashi/Desktop/chess++/node_modules/.bin/tapi"
+      - "/home/ashimashi/Desktop/node_modules/.bin/tapi"
+      - "/home/ashimashi/node_modules/.bin/tapi"
+      - "/home/node_modules/.bin/tapi"
+      - "/node_modules/.bin/tapi"
+      - "/home/ashimashi/.cache/JetBrains/acp-agents/.runtimes/node/24.13.0/lib/node_modules/npm/node_modules/@npmcli/run-script/lib/node-gyp-bin/tapi"
+      - "/home/ashimashi/.cache/JetBrains/acp-agents/.runtimes/node/24.13.0/bin/tapi"
       - "/usr/local/sbin/tapi"
       - "/usr/local/bin/tapi"
       - "/usr/bin/site_perl/tapi"
       - "/usr/bin/vendor_perl/tapi"
       - "/usr/bin/core_perl/tapi"
       - "/var/lib/snapd/snap/bin/tapi"
-      - "/home/ashimashi/.config/Code/User/globalStorage/github.copilot-chat/debugCommand/tapi"
+      - "/usr/lib/jvm/default/bin/tapi"
     found: false
     search_context:
       ENV{PATH}:
+        - "/home/ashimashi/.cache/JetBrains/acp-agents/.runtimes/node/24.13.0/npm-cache/_npx/41f6d7b756d49860/node_modules/.bin"
+        - "/home/ashimashi/Desktop/chess++/node_modules/.bin"
+        - "/home/ashimashi/Desktop/node_modules/.bin"
+        - "/home/ashimashi/node_modules/.bin"
+        - "/home/node_modules/.bin"
+        - "/node_modules/.bin"
+        - "/home/ashimashi/.cache/JetBrains/acp-agents/.runtimes/node/24.13.0/lib/node_modules/npm/node_modules/@npmcli/run-script/lib/node-gyp-bin"
+        - "/home/ashimashi/.cache/JetBrains/acp-agents/.runtimes/node/24.13.0/bin"
         - "/usr/local/sbin"
         - "/usr/local/bin"
         - "/usr/bin"
@@ -652,7 +932,7 @@ events:
         - "/usr/bin/vendor_perl"
         - "/usr/bin/core_perl"
         - "/var/lib/snapd/snap/bin"
-        - "/home/ashimashi/.config/Code/User/globalStorage/github.copilot-chat/debugCommand"
+        - "/usr/lib/jvm/default/bin"
   -
     kind: "find-v1"
     backtrace:
@@ -677,41 +957,81 @@ events:
       - "gcc-ar"
     candidate_directories:
       - "/usr/bin/"
+      - "/home/ashimashi/.cache/JetBrains/acp-agents/.runtimes/node/24.13.0/npm-cache/_npx/41f6d7b756d49860/node_modules/.bin/"
+      - "/home/ashimashi/Desktop/chess++/node_modules/.bin/"
+      - "/home/ashimashi/Desktop/node_modules/.bin/"
+      - "/home/ashimashi/node_modules/.bin/"
+      - "/home/node_modules/.bin/"
+      - "/node_modules/.bin/"
+      - "/home/ashimashi/.cache/JetBrains/acp-agents/.runtimes/node/24.13.0/lib/node_modules/npm/node_modules/@npmcli/run-script/lib/node-gyp-bin/"
+      - "/home/ashimashi/.cache/JetBrains/acp-agents/.runtimes/node/24.13.0/bin/"
       - "/usr/local/sbin/"
       - "/usr/local/bin/"
       - "/usr/bin/site_perl/"
       - "/usr/bin/vendor_perl/"
       - "/usr/bin/core_perl/"
       - "/var/lib/snapd/snap/bin/"
-      - "/home/ashimashi/.config/Code/User/globalStorage/github.copilot-chat/debugCommand/"
+      - "/usr/lib/jvm/default/bin/"
     searched_directories:
       - "/usr/bin/gcc-ar-15.2"
+      - "/home/ashimashi/.cache/JetBrains/acp-agents/.runtimes/node/24.13.0/npm-cache/_npx/41f6d7b756d49860/node_modules/.bin/gcc-ar-15.2"
+      - "/home/ashimashi/Desktop/chess++/node_modules/.bin/gcc-ar-15.2"
+      - "/home/ashimashi/Desktop/node_modules/.bin/gcc-ar-15.2"
+      - "/home/ashimashi/node_modules/.bin/gcc-ar-15.2"
+      - "/home/node_modules/.bin/gcc-ar-15.2"
+      - "/node_modules/.bin/gcc-ar-15.2"
+      - "/home/ashimashi/.cache/JetBrains/acp-agents/.runtimes/node/24.13.0/lib/node_modules/npm/node_modules/@npmcli/run-script/lib/node-gyp-bin/gcc-ar-15.2"
+      - "/home/ashimashi/.cache/JetBrains/acp-agents/.runtimes/node/24.13.0/bin/gcc-ar-15.2"
       - "/usr/local/sbin/gcc-ar-15.2"
       - "/usr/local/bin/gcc-ar-15.2"
       - "/usr/bin/site_perl/gcc-ar-15.2"
       - "/usr/bin/vendor_perl/gcc-ar-15.2"
       - "/usr/bin/core_perl/gcc-ar-15.2"
       - "/var/lib/snapd/snap/bin/gcc-ar-15.2"
-      - "/home/ashimashi/.config/Code/User/globalStorage/github.copilot-chat/debugCommand/gcc-ar-15.2"
+      - "/usr/lib/jvm/default/bin/gcc-ar-15.2"
       - "/usr/bin/gcc-ar-15"
+      - "/home/ashimashi/.cache/JetBrains/acp-agents/.runtimes/node/24.13.0/npm-cache/_npx/41f6d7b756d49860/node_modules/.bin/gcc-ar-15"
+      - "/home/ashimashi/Desktop/chess++/node_modules/.bin/gcc-ar-15"
+      - "/home/ashimashi/Desktop/node_modules/.bin/gcc-ar-15"
+      - "/home/ashimashi/node_modules/.bin/gcc-ar-15"
+      - "/home/node_modules/.bin/gcc-ar-15"
+      - "/node_modules/.bin/gcc-ar-15"
+      - "/home/ashimashi/.cache/JetBrains/acp-agents/.runtimes/node/24.13.0/lib/node_modules/npm/node_modules/@npmcli/run-script/lib/node-gyp-bin/gcc-ar-15"
+      - "/home/ashimashi/.cache/JetBrains/acp-agents/.runtimes/node/24.13.0/bin/gcc-ar-15"
       - "/usr/local/sbin/gcc-ar-15"
       - "/usr/local/bin/gcc-ar-15"
       - "/usr/bin/site_perl/gcc-ar-15"
       - "/usr/bin/vendor_perl/gcc-ar-15"
       - "/usr/bin/core_perl/gcc-ar-15"
       - "/var/lib/snapd/snap/bin/gcc-ar-15"
-      - "/home/ashimashi/.config/Code/User/globalStorage/github.copilot-chat/debugCommand/gcc-ar-15"
+      - "/usr/lib/jvm/default/bin/gcc-ar-15"
       - "/usr/bin/gcc-ar15"
+      - "/home/ashimashi/.cache/JetBrains/acp-agents/.runtimes/node/24.13.0/npm-cache/_npx/41f6d7b756d49860/node_modules/.bin/gcc-ar15"
+      - "/home/ashimashi/Desktop/chess++/node_modules/.bin/gcc-ar15"
+      - "/home/ashimashi/Desktop/node_modules/.bin/gcc-ar15"
+      - "/home/ashimashi/node_modules/.bin/gcc-ar15"
+      - "/home/node_modules/.bin/gcc-ar15"
+      - "/node_modules/.bin/gcc-ar15"
+      - "/home/ashimashi/.cache/JetBrains/acp-agents/.runtimes/node/24.13.0/lib/node_modules/npm/node_modules/@npmcli/run-script/lib/node-gyp-bin/gcc-ar15"
+      - "/home/ashimashi/.cache/JetBrains/acp-agents/.runtimes/node/24.13.0/bin/gcc-ar15"
       - "/usr/local/sbin/gcc-ar15"
       - "/usr/local/bin/gcc-ar15"
       - "/usr/bin/site_perl/gcc-ar15"
       - "/usr/bin/vendor_perl/gcc-ar15"
       - "/usr/bin/core_perl/gcc-ar15"
       - "/var/lib/snapd/snap/bin/gcc-ar15"
-      - "/home/ashimashi/.config/Code/User/globalStorage/github.copilot-chat/debugCommand/gcc-ar15"
+      - "/usr/lib/jvm/default/bin/gcc-ar15"
     found: "/usr/bin/gcc-ar"
     search_context:
       ENV{PATH}:
+        - "/home/ashimashi/.cache/JetBrains/acp-agents/.runtimes/node/24.13.0/npm-cache/_npx/41f6d7b756d49860/node_modules/.bin"
+        - "/home/ashimashi/Desktop/chess++/node_modules/.bin"
+        - "/home/ashimashi/Desktop/node_modules/.bin"
+        - "/home/ashimashi/node_modules/.bin"
+        - "/home/node_modules/.bin"
+        - "/node_modules/.bin"
+        - "/home/ashimashi/.cache/JetBrains/acp-agents/.runtimes/node/24.13.0/lib/node_modules/npm/node_modules/@npmcli/run-script/lib/node-gyp-bin"
+        - "/home/ashimashi/.cache/JetBrains/acp-agents/.runtimes/node/24.13.0/bin"
         - "/usr/local/sbin"
         - "/usr/local/bin"
         - "/usr/bin"
@@ -719,7 +1039,7 @@ events:
         - "/usr/bin/vendor_perl"
         - "/usr/bin/core_perl"
         - "/var/lib/snapd/snap/bin"
-        - "/home/ashimashi/.config/Code/User/globalStorage/github.copilot-chat/debugCommand"
+        - "/usr/lib/jvm/default/bin"
   -
     kind: "find-v1"
     backtrace:
@@ -744,41 +1064,81 @@ events:
       - "gcc-ranlib"
     candidate_directories:
       - "/usr/bin/"
+      - "/home/ashimashi/.cache/JetBrains/acp-agents/.runtimes/node/24.13.0/npm-cache/_npx/41f6d7b756d49860/node_modules/.bin/"
+      - "/home/ashimashi/Desktop/chess++/node_modules/.bin/"
+      - "/home/ashimashi/Desktop/node_modules/.bin/"
+      - "/home/ashimashi/node_modules/.bin/"
+      - "/home/node_modules/.bin/"
+      - "/node_modules/.bin/"
+      - "/home/ashimashi/.cache/JetBrains/acp-agents/.runtimes/node/24.13.0/lib/node_modules/npm/node_modules/@npmcli/run-script/lib/node-gyp-bin/"
+      - "/home/ashimashi/.cache/JetBrains/acp-agents/.runtimes/node/24.13.0/bin/"
       - "/usr/local/sbin/"
       - "/usr/local/bin/"
       - "/usr/bin/site_perl/"
       - "/usr/bin/vendor_perl/"
       - "/usr/bin/core_perl/"
       - "/var/lib/snapd/snap/bin/"
-      - "/home/ashimashi/.config/Code/User/globalStorage/github.copilot-chat/debugCommand/"
+      - "/usr/lib/jvm/default/bin/"
     searched_directories:
       - "/usr/bin/gcc-ranlib-15.2"
+      - "/home/ashimashi/.cache/JetBrains/acp-agents/.runtimes/node/24.13.0/npm-cache/_npx/41f6d7b756d49860/node_modules/.bin/gcc-ranlib-15.2"
+      - "/home/ashimashi/Desktop/chess++/node_modules/.bin/gcc-ranlib-15.2"
+      - "/home/ashimashi/Desktop/node_modules/.bin/gcc-ranlib-15.2"
+      - "/home/ashimashi/node_modules/.bin/gcc-ranlib-15.2"
+      - "/home/node_modules/.bin/gcc-ranlib-15.2"
+      - "/node_modules/.bin/gcc-ranlib-15.2"
+      - "/home/ashimashi/.cache/JetBrains/acp-agents/.runtimes/node/24.13.0/lib/node_modules/npm/node_modules/@npmcli/run-script/lib/node-gyp-bin/gcc-ranlib-15.2"
+      - "/home/ashimashi/.cache/JetBrains/acp-agents/.runtimes/node/24.13.0/bin/gcc-ranlib-15.2"
       - "/usr/local/sbin/gcc-ranlib-15.2"
       - "/usr/local/bin/gcc-ranlib-15.2"
       - "/usr/bin/site_perl/gcc-ranlib-15.2"
       - "/usr/bin/vendor_perl/gcc-ranlib-15.2"
       - "/usr/bin/core_perl/gcc-ranlib-15.2"
       - "/var/lib/snapd/snap/bin/gcc-ranlib-15.2"
-      - "/home/ashimashi/.config/Code/User/globalStorage/github.copilot-chat/debugCommand/gcc-ranlib-15.2"
+      - "/usr/lib/jvm/default/bin/gcc-ranlib-15.2"
       - "/usr/bin/gcc-ranlib-15"
+      - "/home/ashimashi/.cache/JetBrains/acp-agents/.runtimes/node/24.13.0/npm-cache/_npx/41f6d7b756d49860/node_modules/.bin/gcc-ranlib-15"
+      - "/home/ashimashi/Desktop/chess++/node_modules/.bin/gcc-ranlib-15"
+      - "/home/ashimashi/Desktop/node_modules/.bin/gcc-ranlib-15"
+      - "/home/ashimashi/node_modules/.bin/gcc-ranlib-15"
+      - "/home/node_modules/.bin/gcc-ranlib-15"
+      - "/node_modules/.bin/gcc-ranlib-15"
+      - "/home/ashimashi/.cache/JetBrains/acp-agents/.runtimes/node/24.13.0/lib/node_modules/npm/node_modules/@npmcli/run-script/lib/node-gyp-bin/gcc-ranlib-15"
+      - "/home/ashimashi/.cache/JetBrains/acp-agents/.runtimes/node/24.13.0/bin/gcc-ranlib-15"
       - "/usr/local/sbin/gcc-ranlib-15"
       - "/usr/local/bin/gcc-ranlib-15"
       - "/usr/bin/site_perl/gcc-ranlib-15"
       - "/usr/bin/vendor_perl/gcc-ranlib-15"
       - "/usr/bin/core_perl/gcc-ranlib-15"
       - "/var/lib/snapd/snap/bin/gcc-ranlib-15"
-      - "/home/ashimashi/.config/Code/User/globalStorage/github.copilot-chat/debugCommand/gcc-ranlib-15"
+      - "/usr/lib/jvm/default/bin/gcc-ranlib-15"
       - "/usr/bin/gcc-ranlib15"
+      - "/home/ashimashi/.cache/JetBrains/acp-agents/.runtimes/node/24.13.0/npm-cache/_npx/41f6d7b756d49860/node_modules/.bin/gcc-ranlib15"
+      - "/home/ashimashi/Desktop/chess++/node_modules/.bin/gcc-ranlib15"
+      - "/home/ashimashi/Desktop/node_modules/.bin/gcc-ranlib15"
+      - "/home/ashimashi/node_modules/.bin/gcc-ranlib15"
+      - "/home/node_modules/.bin/gcc-ranlib15"
+      - "/node_modules/.bin/gcc-ranlib15"
+      - "/home/ashimashi/.cache/JetBrains/acp-agents/.runtimes/node/24.13.0/lib/node_modules/npm/node_modules/@npmcli/run-script/lib/node-gyp-bin/gcc-ranlib15"
+      - "/home/ashimashi/.cache/JetBrains/acp-agents/.runtimes/node/24.13.0/bin/gcc-ranlib15"
       - "/usr/local/sbin/gcc-ranlib15"
       - "/usr/local/bin/gcc-ranlib15"
       - "/usr/bin/site_perl/gcc-ranlib15"
       - "/usr/bin/vendor_perl/gcc-ranlib15"
       - "/usr/bin/core_perl/gcc-ranlib15"
       - "/var/lib/snapd/snap/bin/gcc-ranlib15"
-      - "/home/ashimashi/.config/Code/User/globalStorage/github.copilot-chat/debugCommand/gcc-ranlib15"
+      - "/usr/lib/jvm/default/bin/gcc-ranlib15"
     found: "/usr/bin/gcc-ranlib"
     search_context:
       ENV{PATH}:
+        - "/home/ashimashi/.cache/JetBrains/acp-agents/.runtimes/node/24.13.0/npm-cache/_npx/41f6d7b756d49860/node_modules/.bin"
+        - "/home/ashimashi/Desktop/chess++/node_modules/.bin"
+        - "/home/ashimashi/Desktop/node_modules/.bin"
+        - "/home/ashimashi/node_modules/.bin"
+        - "/home/node_modules/.bin"
+        - "/node_modules/.bin"
+        - "/home/ashimashi/.cache/JetBrains/acp-agents/.runtimes/node/24.13.0/lib/node_modules/npm/node_modules/@npmcli/run-script/lib/node-gyp-bin"
+        - "/home/ashimashi/.cache/JetBrains/acp-agents/.runtimes/node/24.13.0/bin"
         - "/usr/local/sbin"
         - "/usr/local/bin"
         - "/usr/bin"
@@ -786,7 +1146,7 @@ events:
         - "/usr/bin/vendor_perl"
         - "/usr/bin/core_perl"
         - "/var/lib/snapd/snap/bin"
-        - "/home/ashimashi/.config/Code/User/globalStorage/github.copilot-chat/debugCommand"
+        - "/usr/lib/jvm/default/bin"
   -
     kind: "find-v1"
     backtrace:
@@ -820,6 +1180,14 @@ events:
     found: "/usr/bin/c++"
     search_context:
       ENV{PATH}:
+        - "/home/ashimashi/.cache/JetBrains/acp-agents/.runtimes/node/24.13.0/npm-cache/_npx/41f6d7b756d49860/node_modules/.bin"
+        - "/home/ashimashi/Desktop/chess++/node_modules/.bin"
+        - "/home/ashimashi/Desktop/node_modules/.bin"
+        - "/home/ashimashi/node_modules/.bin"
+        - "/home/node_modules/.bin"
+        - "/node_modules/.bin"
+        - "/home/ashimashi/.cache/JetBrains/acp-agents/.runtimes/node/24.13.0/lib/node_modules/npm/node_modules/@npmcli/run-script/lib/node-gyp-bin"
+        - "/home/ashimashi/.cache/JetBrains/acp-agents/.runtimes/node/24.13.0/bin"
         - "/usr/local/sbin"
         - "/usr/local/bin"
         - "/usr/bin"
@@ -827,7 +1195,7 @@ events:
         - "/usr/bin/vendor_perl"
         - "/usr/bin/core_perl"
         - "/var/lib/snapd/snap/bin"
-        - "/home/ashimashi/.config/Code/User/globalStorage/github.copilot-chat/debugCommand"
+        - "/usr/lib/jvm/default/bin"
   -
     kind: "find-v1"
     backtrace:
@@ -855,6 +1223,14 @@ events:
     found: "/usr/share/cmake/Modules/CMakeCXXCompilerId.cpp.in"
     search_context:
       ENV{PATH}:
+        - "/home/ashimashi/.cache/JetBrains/acp-agents/.runtimes/node/24.13.0/npm-cache/_npx/41f6d7b756d49860/node_modules/.bin"
+        - "/home/ashimashi/Desktop/chess++/node_modules/.bin"
+        - "/home/ashimashi/Desktop/node_modules/.bin"
+        - "/home/ashimashi/node_modules/.bin"
+        - "/home/node_modules/.bin"
+        - "/node_modules/.bin"
+        - "/home/ashimashi/.cache/JetBrains/acp-agents/.runtimes/node/24.13.0/lib/node_modules/npm/node_modules/@npmcli/run-script/lib/node-gyp-bin"
+        - "/home/ashimashi/.cache/JetBrains/acp-agents/.runtimes/node/24.13.0/bin"
         - "/usr/local/sbin"
         - "/usr/local/bin"
         - "/usr/bin"
@@ -862,7 +1238,7 @@ events:
         - "/usr/bin/vendor_perl"
         - "/usr/bin/core_perl"
         - "/var/lib/snapd/snap/bin"
-        - "/home/ashimashi/.config/Code/User/globalStorage/github.copilot-chat/debugCommand"
+        - "/usr/lib/jvm/default/bin"
   -
     kind: "message-v1"
     backtrace:
@@ -883,7 +1259,7 @@ events:
       Compilation of the CXX compiler identification source "CMakeCXXCompilerId.cpp" produced "a.out"
       
       The CXX compiler identification is GNU, found in:
-        /home/ashimashi/Desktop/chess++/chess-/build/CMakeFiles/4.2.0/CompilerIdCXX/a.out
+        /home/ashimashi/Desktop/chess++/chess-/build/CMakeFiles/4.2.3/CompilerIdCXX/a.out
       
   -
     kind: "find-v1"
@@ -909,41 +1285,81 @@ events:
       - "gcc-ar"
     candidate_directories:
       - "/usr/bin/"
+      - "/home/ashimashi/.cache/JetBrains/acp-agents/.runtimes/node/24.13.0/npm-cache/_npx/41f6d7b756d49860/node_modules/.bin/"
+      - "/home/ashimashi/Desktop/chess++/node_modules/.bin/"
+      - "/home/ashimashi/Desktop/node_modules/.bin/"
+      - "/home/ashimashi/node_modules/.bin/"
+      - "/home/node_modules/.bin/"
+      - "/node_modules/.bin/"
+      - "/home/ashimashi/.cache/JetBrains/acp-agents/.runtimes/node/24.13.0/lib/node_modules/npm/node_modules/@npmcli/run-script/lib/node-gyp-bin/"
+      - "/home/ashimashi/.cache/JetBrains/acp-agents/.runtimes/node/24.13.0/bin/"
       - "/usr/local/sbin/"
       - "/usr/local/bin/"
       - "/usr/bin/site_perl/"
       - "/usr/bin/vendor_perl/"
       - "/usr/bin/core_perl/"
       - "/var/lib/snapd/snap/bin/"
-      - "/home/ashimashi/.config/Code/User/globalStorage/github.copilot-chat/debugCommand/"
+      - "/usr/lib/jvm/default/bin/"
     searched_directories:
       - "/usr/bin/gcc-ar-15.2"
+      - "/home/ashimashi/.cache/JetBrains/acp-agents/.runtimes/node/24.13.0/npm-cache/_npx/41f6d7b756d49860/node_modules/.bin/gcc-ar-15.2"
+      - "/home/ashimashi/Desktop/chess++/node_modules/.bin/gcc-ar-15.2"
+      - "/home/ashimashi/Desktop/node_modules/.bin/gcc-ar-15.2"
+      - "/home/ashimashi/node_modules/.bin/gcc-ar-15.2"
+      - "/home/node_modules/.bin/gcc-ar-15.2"
+      - "/node_modules/.bin/gcc-ar-15.2"
+      - "/home/ashimashi/.cache/JetBrains/acp-agents/.runtimes/node/24.13.0/lib/node_modules/npm/node_modules/@npmcli/run-script/lib/node-gyp-bin/gcc-ar-15.2"
+      - "/home/ashimashi/.cache/JetBrains/acp-agents/.runtimes/node/24.13.0/bin/gcc-ar-15.2"
       - "/usr/local/sbin/gcc-ar-15.2"
       - "/usr/local/bin/gcc-ar-15.2"
       - "/usr/bin/site_perl/gcc-ar-15.2"
       - "/usr/bin/vendor_perl/gcc-ar-15.2"
       - "/usr/bin/core_perl/gcc-ar-15.2"
       - "/var/lib/snapd/snap/bin/gcc-ar-15.2"
-      - "/home/ashimashi/.config/Code/User/globalStorage/github.copilot-chat/debugCommand/gcc-ar-15.2"
+      - "/usr/lib/jvm/default/bin/gcc-ar-15.2"
       - "/usr/bin/gcc-ar-15"
+      - "/home/ashimashi/.cache/JetBrains/acp-agents/.runtimes/node/24.13.0/npm-cache/_npx/41f6d7b756d49860/node_modules/.bin/gcc-ar-15"
+      - "/home/ashimashi/Desktop/chess++/node_modules/.bin/gcc-ar-15"
+      - "/home/ashimashi/Desktop/node_modules/.bin/gcc-ar-15"
+      - "/home/ashimashi/node_modules/.bin/gcc-ar-15"
+      - "/home/node_modules/.bin/gcc-ar-15"
+      - "/node_modules/.bin/gcc-ar-15"
+      - "/home/ashimashi/.cache/JetBrains/acp-agents/.runtimes/node/24.13.0/lib/node_modules/npm/node_modules/@npmcli/run-script/lib/node-gyp-bin/gcc-ar-15"
+      - "/home/ashimashi/.cache/JetBrains/acp-agents/.runtimes/node/24.13.0/bin/gcc-ar-15"
       - "/usr/local/sbin/gcc-ar-15"
       - "/usr/local/bin/gcc-ar-15"
       - "/usr/bin/site_perl/gcc-ar-15"
       - "/usr/bin/vendor_perl/gcc-ar-15"
       - "/usr/bin/core_perl/gcc-ar-15"
       - "/var/lib/snapd/snap/bin/gcc-ar-15"
-      - "/home/ashimashi/.config/Code/User/globalStorage/github.copilot-chat/debugCommand/gcc-ar-15"
+      - "/usr/lib/jvm/default/bin/gcc-ar-15"
       - "/usr/bin/gcc-ar15"
+      - "/home/ashimashi/.cache/JetBrains/acp-agents/.runtimes/node/24.13.0/npm-cache/_npx/41f6d7b756d49860/node_modules/.bin/gcc-ar15"
+      - "/home/ashimashi/Desktop/chess++/node_modules/.bin/gcc-ar15"
+      - "/home/ashimashi/Desktop/node_modules/.bin/gcc-ar15"
+      - "/home/ashimashi/node_modules/.bin/gcc-ar15"
+      - "/home/node_modules/.bin/gcc-ar15"
+      - "/node_modules/.bin/gcc-ar15"
+      - "/home/ashimashi/.cache/JetBrains/acp-agents/.runtimes/node/24.13.0/lib/node_modules/npm/node_modules/@npmcli/run-script/lib/node-gyp-bin/gcc-ar15"
+      - "/home/ashimashi/.cache/JetBrains/acp-agents/.runtimes/node/24.13.0/bin/gcc-ar15"
       - "/usr/local/sbin/gcc-ar15"
       - "/usr/local/bin/gcc-ar15"
       - "/usr/bin/site_perl/gcc-ar15"
       - "/usr/bin/vendor_perl/gcc-ar15"
       - "/usr/bin/core_perl/gcc-ar15"
       - "/var/lib/snapd/snap/bin/gcc-ar15"
-      - "/home/ashimashi/.config/Code/User/globalStorage/github.copilot-chat/debugCommand/gcc-ar15"
+      - "/usr/lib/jvm/default/bin/gcc-ar15"
     found: "/usr/bin/gcc-ar"
     search_context:
       ENV{PATH}:
+        - "/home/ashimashi/.cache/JetBrains/acp-agents/.runtimes/node/24.13.0/npm-cache/_npx/41f6d7b756d49860/node_modules/.bin"
+        - "/home/ashimashi/Desktop/chess++/node_modules/.bin"
+        - "/home/ashimashi/Desktop/node_modules/.bin"
+        - "/home/ashimashi/node_modules/.bin"
+        - "/home/node_modules/.bin"
+        - "/node_modules/.bin"
+        - "/home/ashimashi/.cache/JetBrains/acp-agents/.runtimes/node/24.13.0/lib/node_modules/npm/node_modules/@npmcli/run-script/lib/node-gyp-bin"
+        - "/home/ashimashi/.cache/JetBrains/acp-agents/.runtimes/node/24.13.0/bin"
         - "/usr/local/sbin"
         - "/usr/local/bin"
         - "/usr/bin"
@@ -951,7 +1367,7 @@ events:
         - "/usr/bin/vendor_perl"
         - "/usr/bin/core_perl"
         - "/var/lib/snapd/snap/bin"
-        - "/home/ashimashi/.config/Code/User/globalStorage/github.copilot-chat/debugCommand"
+        - "/usr/lib/jvm/default/bin"
   -
     kind: "find-v1"
     backtrace:
@@ -976,41 +1392,81 @@ events:
       - "gcc-ranlib"
     candidate_directories:
       - "/usr/bin/"
+      - "/home/ashimashi/.cache/JetBrains/acp-agents/.runtimes/node/24.13.0/npm-cache/_npx/41f6d7b756d49860/node_modules/.bin/"
+      - "/home/ashimashi/Desktop/chess++/node_modules/.bin/"
+      - "/home/ashimashi/Desktop/node_modules/.bin/"
+      - "/home/ashimashi/node_modules/.bin/"
+      - "/home/node_modules/.bin/"
+      - "/node_modules/.bin/"
+      - "/home/ashimashi/.cache/JetBrains/acp-agents/.runtimes/node/24.13.0/lib/node_modules/npm/node_modules/@npmcli/run-script/lib/node-gyp-bin/"
+      - "/home/ashimashi/.cache/JetBrains/acp-agents/.runtimes/node/24.13.0/bin/"
       - "/usr/local/sbin/"
       - "/usr/local/bin/"
       - "/usr/bin/site_perl/"
       - "/usr/bin/vendor_perl/"
       - "/usr/bin/core_perl/"
       - "/var/lib/snapd/snap/bin/"
-      - "/home/ashimashi/.config/Code/User/globalStorage/github.copilot-chat/debugCommand/"
+      - "/usr/lib/jvm/default/bin/"
     searched_directories:
       - "/usr/bin/gcc-ranlib-15.2"
+      - "/home/ashimashi/.cache/JetBrains/acp-agents/.runtimes/node/24.13.0/npm-cache/_npx/41f6d7b756d49860/node_modules/.bin/gcc-ranlib-15.2"
+      - "/home/ashimashi/Desktop/chess++/node_modules/.bin/gcc-ranlib-15.2"
+      - "/home/ashimashi/Desktop/node_modules/.bin/gcc-ranlib-15.2"
+      - "/home/ashimashi/node_modules/.bin/gcc-ranlib-15.2"
+      - "/home/node_modules/.bin/gcc-ranlib-15.2"
+      - "/node_modules/.bin/gcc-ranlib-15.2"
+      - "/home/ashimashi/.cache/JetBrains/acp-agents/.runtimes/node/24.13.0/lib/node_modules/npm/node_modules/@npmcli/run-script/lib/node-gyp-bin/gcc-ranlib-15.2"
+      - "/home/ashimashi/.cache/JetBrains/acp-agents/.runtimes/node/24.13.0/bin/gcc-ranlib-15.2"
       - "/usr/local/sbin/gcc-ranlib-15.2"
       - "/usr/local/bin/gcc-ranlib-15.2"
       - "/usr/bin/site_perl/gcc-ranlib-15.2"
       - "/usr/bin/vendor_perl/gcc-ranlib-15.2"
       - "/usr/bin/core_perl/gcc-ranlib-15.2"
       - "/var/lib/snapd/snap/bin/gcc-ranlib-15.2"
-      - "/home/ashimashi/.config/Code/User/globalStorage/github.copilot-chat/debugCommand/gcc-ranlib-15.2"
+      - "/usr/lib/jvm/default/bin/gcc-ranlib-15.2"
       - "/usr/bin/gcc-ranlib-15"
+      - "/home/ashimashi/.cache/JetBrains/acp-agents/.runtimes/node/24.13.0/npm-cache/_npx/41f6d7b756d49860/node_modules/.bin/gcc-ranlib-15"
+      - "/home/ashimashi/Desktop/chess++/node_modules/.bin/gcc-ranlib-15"
+      - "/home/ashimashi/Desktop/node_modules/.bin/gcc-ranlib-15"
+      - "/home/ashimashi/node_modules/.bin/gcc-ranlib-15"
+      - "/home/node_modules/.bin/gcc-ranlib-15"
+      - "/node_modules/.bin/gcc-ranlib-15"
+      - "/home/ashimashi/.cache/JetBrains/acp-agents/.runtimes/node/24.13.0/lib/node_modules/npm/node_modules/@npmcli/run-script/lib/node-gyp-bin/gcc-ranlib-15"
+      - "/home/ashimashi/.cache/JetBrains/acp-agents/.runtimes/node/24.13.0/bin/gcc-ranlib-15"
       - "/usr/local/sbin/gcc-ranlib-15"
       - "/usr/local/bin/gcc-ranlib-15"
       - "/usr/bin/site_perl/gcc-ranlib-15"
       - "/usr/bin/vendor_perl/gcc-ranlib-15"
       - "/usr/bin/core_perl/gcc-ranlib-15"
       - "/var/lib/snapd/snap/bin/gcc-ranlib-15"
-      - "/home/ashimashi/.config/Code/User/globalStorage/github.copilot-chat/debugCommand/gcc-ranlib-15"
+      - "/usr/lib/jvm/default/bin/gcc-ranlib-15"
       - "/usr/bin/gcc-ranlib15"
+      - "/home/ashimashi/.cache/JetBrains/acp-agents/.runtimes/node/24.13.0/npm-cache/_npx/41f6d7b756d49860/node_modules/.bin/gcc-ranlib15"
+      - "/home/ashimashi/Desktop/chess++/node_modules/.bin/gcc-ranlib15"
+      - "/home/ashimashi/Desktop/node_modules/.bin/gcc-ranlib15"
+      - "/home/ashimashi/node_modules/.bin/gcc-ranlib15"
+      - "/home/node_modules/.bin/gcc-ranlib15"
+      - "/node_modules/.bin/gcc-ranlib15"
+      - "/home/ashimashi/.cache/JetBrains/acp-agents/.runtimes/node/24.13.0/lib/node_modules/npm/node_modules/@npmcli/run-script/lib/node-gyp-bin/gcc-ranlib15"
+      - "/home/ashimashi/.cache/JetBrains/acp-agents/.runtimes/node/24.13.0/bin/gcc-ranlib15"
       - "/usr/local/sbin/gcc-ranlib15"
       - "/usr/local/bin/gcc-ranlib15"
       - "/usr/bin/site_perl/gcc-ranlib15"
       - "/usr/bin/vendor_perl/gcc-ranlib15"
       - "/usr/bin/core_perl/gcc-ranlib15"
       - "/var/lib/snapd/snap/bin/gcc-ranlib15"
-      - "/home/ashimashi/.config/Code/User/globalStorage/github.copilot-chat/debugCommand/gcc-ranlib15"
+      - "/usr/lib/jvm/default/bin/gcc-ranlib15"
     found: "/usr/bin/gcc-ranlib"
     search_context:
       ENV{PATH}:
+        - "/home/ashimashi/.cache/JetBrains/acp-agents/.runtimes/node/24.13.0/npm-cache/_npx/41f6d7b756d49860/node_modules/.bin"
+        - "/home/ashimashi/Desktop/chess++/node_modules/.bin"
+        - "/home/ashimashi/Desktop/node_modules/.bin"
+        - "/home/ashimashi/node_modules/.bin"
+        - "/home/node_modules/.bin"
+        - "/node_modules/.bin"
+        - "/home/ashimashi/.cache/JetBrains/acp-agents/.runtimes/node/24.13.0/lib/node_modules/npm/node_modules/@npmcli/run-script/lib/node-gyp-bin"
+        - "/home/ashimashi/.cache/JetBrains/acp-agents/.runtimes/node/24.13.0/bin"
         - "/usr/local/sbin"
         - "/usr/local/bin"
         - "/usr/bin"
@@ -1018,7 +1474,7 @@ events:
         - "/usr/bin/vendor_perl"
         - "/usr/bin/core_perl"
         - "/var/lib/snapd/snap/bin"
-        - "/home/ashimashi/.config/Code/User/globalStorage/github.copilot-chat/debugCommand"
+        - "/usr/lib/jvm/default/bin"
   -
     kind: "try_compile-v1"
     backtrace:
@@ -1028,8 +1484,8 @@ events:
     checks:
       - "Detecting C compiler ABI info"
     directories:
-      source: "/home/ashimashi/Desktop/chess++/chess-/build/CMakeFiles/CMakeScratch/TryCompile-UAB719"
-      binary: "/home/ashimashi/Desktop/chess++/chess-/build/CMakeFiles/CMakeScratch/TryCompile-UAB719"
+      source: "/home/ashimashi/Desktop/chess++/chess-/build/CMakeFiles/CMakeScratch/TryCompile-sCKg7o"
+      binary: "/home/ashimashi/Desktop/chess++/chess-/build/CMakeFiles/CMakeScratch/TryCompile-sCKg7o"
     cmakeVariables:
       CMAKE_C_FLAGS: ""
       CMAKE_C_FLAGS_DEBUG: "-g"
@@ -1038,24 +1494,24 @@ events:
       variable: "CMAKE_C_ABI_COMPILED"
       cached: true
       stdout: |
-        Change Dir: '/home/ashimashi/Desktop/chess++/chess-/build/CMakeFiles/CMakeScratch/TryCompile-UAB719'
+        Change Dir: '/home/ashimashi/Desktop/chess++/chess-/build/CMakeFiles/CMakeScratch/TryCompile-sCKg7o'
         
-        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/make -f Makefile cmTC_4ff27/fast
-        /usr/bin/make  -f CMakeFiles/cmTC_4ff27.dir/build.make CMakeFiles/cmTC_4ff27.dir/build
-        make[1]: Entering directory '/home/ashimashi/Desktop/chess++/chess-/build/CMakeFiles/CMakeScratch/TryCompile-UAB719'
-        Building C object CMakeFiles/cmTC_4ff27.dir/CMakeCCompilerABI.c.o
-        /usr/bin/cc   -v -o CMakeFiles/cmTC_4ff27.dir/CMakeCCompilerABI.c.o -c /usr/share/cmake/Modules/CMakeCCompilerABI.c
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/make -f Makefile cmTC_e2e5c/fast
+        /usr/bin/make  -f CMakeFiles/cmTC_e2e5c.dir/build.make CMakeFiles/cmTC_e2e5c.dir/build
+        make[1]: Entering directory '/home/ashimashi/Desktop/chess++/chess-/build/CMakeFiles/CMakeScratch/TryCompile-sCKg7o'
+        Building C object CMakeFiles/cmTC_e2e5c.dir/CMakeCCompilerABI.c.o
+        /usr/bin/cc   -v -o CMakeFiles/cmTC_e2e5c.dir/CMakeCCompilerABI.c.o -c /usr/share/cmake/Modules/CMakeCCompilerABI.c
         Using built-in specs.
         COLLECT_GCC=/usr/bin/cc
         Target: x86_64-pc-linux-gnu
         Configured with: /build/gcc/src/gcc/configure --enable-languages=ada,c,c++,d,fortran,go,lto,m2,objc,obj-c++,rust,cobol --enable-bootstrap --prefix=/usr --libdir=/usr/lib --libexecdir=/usr/lib --mandir=/usr/share/man --infodir=/usr/share/info --with-bugurl=https://gitlab.archlinux.org/archlinux/packaging/packages/gcc/-/issues --with-build-config=bootstrap-lto --with-linker-hash-style=gnu --with-system-zlib --enable-__cxa_atexit --enable-cet=auto --enable-checking=release --enable-clocale=gnu --enable-default-pie --enable-default-ssp --enable-gnu-indirect-function --enable-gnu-unique-object --enable-libstdcxx-backtrace --enable-link-serialization=1 --enable-linker-build-id --enable-lto --enable-multilib --enable-plugin --enable-shared --enable-threads=posix --disable-libssp --disable-libstdcxx-pch --disable-werror
         Thread model: posix
         Supported LTO compression algorithms: zlib zstd
-        gcc version 15.2.1 20251112 (GCC) 
-        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_4ff27.dir/CMakeCCompilerABI.c.o' '-c' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_4ff27.dir/'
-         /usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/cc1 -quiet -v /usr/share/cmake/Modules/CMakeCCompilerABI.c -quiet -dumpdir CMakeFiles/cmTC_4ff27.dir/ -dumpbase CMakeCCompilerABI.c.c -dumpbase-ext .c -mtune=generic -march=x86-64 -version -o /tmp/ccE82wv2.s
-        GNU C23 (GCC) version 15.2.1 20251112 (x86_64-pc-linux-gnu)
-        	compiled by GNU C version 15.2.1 20251112, GMP version 6.3.0, MPFR version 4.2.2, MPC version 1.3.1, isl version isl-0.27-GMP
+        gcc version 15.2.1 20260209 (GCC) 
+        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_e2e5c.dir/CMakeCCompilerABI.c.o' '-c' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_e2e5c.dir/'
+         /usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/cc1 -quiet -v /usr/share/cmake/Modules/CMakeCCompilerABI.c -quiet -dumpdir CMakeFiles/cmTC_e2e5c.dir/ -dumpbase CMakeCCompilerABI.c.c -dumpbase-ext .c -mtune=generic -march=x86-64 -version -o /tmp/ccnnxEx2.s
+        GNU C23 (GCC) version 15.2.1 20260209 (x86_64-pc-linux-gnu)
+        	compiled by GNU C version 15.2.1 20260209, GMP version 6.3.0, MPFR version 4.2.2, MPC version 1.3.1, isl version isl-0.27-GMP
         
         GGC heuristics: --param ggc-min-expand=100 --param ggc-min-heapsize=131072
         ignoring nonexistent directory "/usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/../../../../x86_64-pc-linux-gnu/include"
@@ -1066,15 +1522,15 @@ events:
          /usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/include-fixed
          /usr/include
         End of search list.
-        Compiler executable checksum: e7e806b0d021308da32115a1780fef1e
-        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_4ff27.dir/CMakeCCompilerABI.c.o' '-c' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_4ff27.dir/'
-         as -v --64 -o CMakeFiles/cmTC_4ff27.dir/CMakeCCompilerABI.c.o /tmp/ccE82wv2.s
-        GNU assembler version 2.45.1 (x86_64-pc-linux-gnu) using BFD version (GNU Binutils) 2.45.1
+        Compiler executable checksum: 4a3176b8a5098bb872007d0a1d5e5fb3
+        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_e2e5c.dir/CMakeCCompilerABI.c.o' '-c' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_e2e5c.dir/'
+         as -v --64 -o CMakeFiles/cmTC_e2e5c.dir/CMakeCCompilerABI.c.o /tmp/ccnnxEx2.s
+        GNU assembler version 2.46 (x86_64-pc-linux-gnu) using BFD version (GNU Binutils) 2.46
         COMPILER_PATH=/usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/:/usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/:/usr/lib/gcc/x86_64-pc-linux-gnu/:/usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/:/usr/lib/gcc/x86_64-pc-linux-gnu/
         LIBRARY_PATH=/usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/:/usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/../../../../lib/:/lib/../lib/:/usr/lib/../lib/:/usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/../../../:/lib/:/usr/lib/
-        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_4ff27.dir/CMakeCCompilerABI.c.o' '-c' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_4ff27.dir/CMakeCCompilerABI.c.'
-        Linking C executable cmTC_4ff27
-        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_4ff27.dir/link.txt --verbose=1
+        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_e2e5c.dir/CMakeCCompilerABI.c.o' '-c' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_e2e5c.dir/CMakeCCompilerABI.c.'
+        Linking C executable cmTC_e2e5c
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_e2e5c.dir/link.txt --verbose=1
         Using built-in specs.
         COLLECT_GCC=/usr/bin/cc
         COLLECT_LTO_WRAPPER=/usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/lto-wrapper
@@ -1082,17 +1538,17 @@ events:
         Configured with: /build/gcc/src/gcc/configure --enable-languages=ada,c,c++,d,fortran,go,lto,m2,objc,obj-c++,rust,cobol --enable-bootstrap --prefix=/usr --libdir=/usr/lib --libexecdir=/usr/lib --mandir=/usr/share/man --infodir=/usr/share/info --with-bugurl=https://gitlab.archlinux.org/archlinux/packaging/packages/gcc/-/issues --with-build-config=bootstrap-lto --with-linker-hash-style=gnu --with-system-zlib --enable-__cxa_atexit --enable-cet=auto --enable-checking=release --enable-clocale=gnu --enable-default-pie --enable-default-ssp --enable-gnu-indirect-function --enable-gnu-unique-object --enable-libstdcxx-backtrace --enable-link-serialization=1 --enable-linker-build-id --enable-lto --enable-multilib --enable-plugin --enable-shared --enable-threads=posix --disable-libssp --disable-libstdcxx-pch --disable-werror
         Thread model: posix
         Supported LTO compression algorithms: zlib zstd
-        gcc version 15.2.1 20251112 (GCC) 
+        gcc version 15.2.1 20260209 (GCC) 
         COMPILER_PATH=/usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/:/usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/:/usr/lib/gcc/x86_64-pc-linux-gnu/:/usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/:/usr/lib/gcc/x86_64-pc-linux-gnu/
         LIBRARY_PATH=/usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/:/usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/../../../../lib/:/lib/../lib/:/usr/lib/../lib/:/usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/../../../:/lib/:/usr/lib/
-        COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_4ff27' '-mtune=generic' '-march=x86-64' '-dumpdir' 'cmTC_4ff27.'
-         /usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/collect2 -plugin /usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/liblto_plugin.so -plugin-opt=/usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/lto-wrapper -plugin-opt=-fresolution=/tmp/ccFjxqSG.res -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s --build-id --eh-frame-hdr --hash-style=gnu -m elf_x86_64 -dynamic-linker /lib64/ld-linux-x86-64.so.2 -pie -o cmTC_4ff27 /usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/../../../../lib/Scrt1.o /usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/../../../../lib/crti.o /usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/crtbeginS.o -L/usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1 -L/usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/../../../../lib -L/lib/../lib -L/usr/lib/../lib -L/usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/../../.. -L/lib -L/usr/lib -v CMakeFiles/cmTC_4ff27.dir/CMakeCCompilerABI.c.o -lgcc --push-state --as-needed -lgcc_s --pop-state -lc -lgcc --push-state --as-needed -lgcc_s --pop-state /usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/crtendS.o /usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/../../../../lib/crtn.o
-        collect2 version 15.2.1 20251112
-        /usr/bin/ld -plugin /usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/liblto_plugin.so -plugin-opt=/usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/lto-wrapper -plugin-opt=-fresolution=/tmp/ccFjxqSG.res -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s --build-id --eh-frame-hdr --hash-style=gnu -m elf_x86_64 -dynamic-linker /lib64/ld-linux-x86-64.so.2 -pie -o cmTC_4ff27 /usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/../../../../lib/Scrt1.o /usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/../../../../lib/crti.o /usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/crtbeginS.o -L/usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1 -L/usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/../../../../lib -L/lib/../lib -L/usr/lib/../lib -L/usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/../../.. -L/lib -L/usr/lib -v CMakeFiles/cmTC_4ff27.dir/CMakeCCompilerABI.c.o -lgcc --push-state --as-needed -lgcc_s --pop-state -lc -lgcc --push-state --as-needed -lgcc_s --pop-state /usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/crtendS.o /usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/../../../../lib/crtn.o
-        GNU ld (GNU Binutils) 2.45.1
-        COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_4ff27' '-mtune=generic' '-march=x86-64' '-dumpdir' 'cmTC_4ff27.'
-        /usr/bin/cc  -v -Wl,-v CMakeFiles/cmTC_4ff27.dir/CMakeCCompilerABI.c.o -o cmTC_4ff27
-        make[1]: Leaving directory '/home/ashimashi/Desktop/chess++/chess-/build/CMakeFiles/CMakeScratch/TryCompile-UAB719'
+        COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_e2e5c' '-mtune=generic' '-march=x86-64' '-dumpdir' 'cmTC_e2e5c.'
+         /usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/collect2 -plugin /usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/liblto_plugin.so -plugin-opt=/usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/lto-wrapper -plugin-opt=-fresolution=/tmp/ccJHTlqE.res -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s --build-id --eh-frame-hdr --hash-style=gnu -m elf_x86_64 -dynamic-linker /lib64/ld-linux-x86-64.so.2 -pie -o cmTC_e2e5c /usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/../../../../lib/Scrt1.o /usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/../../../../lib/crti.o /usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/crtbeginS.o -L/usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1 -L/usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/../../../../lib -L/lib/../lib -L/usr/lib/../lib -L/usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/../../.. -L/lib -L/usr/lib -v CMakeFiles/cmTC_e2e5c.dir/CMakeCCompilerABI.c.o -lgcc --push-state --as-needed -lgcc_s --pop-state -lc -lgcc --push-state --as-needed -lgcc_s --pop-state /usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/crtendS.o /usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/../../../../lib/crtn.o
+        collect2 version 15.2.1 20260209
+        /usr/bin/ld -plugin /usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/liblto_plugin.so -plugin-opt=/usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/lto-wrapper -plugin-opt=-fresolution=/tmp/ccJHTlqE.res -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s --build-id --eh-frame-hdr --hash-style=gnu -m elf_x86_64 -dynamic-linker /lib64/ld-linux-x86-64.so.2 -pie -o cmTC_e2e5c /usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/../../../../lib/Scrt1.o /usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/../../../../lib/crti.o /usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/crtbeginS.o -L/usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1 -L/usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/../../../../lib -L/lib/../lib -L/usr/lib/../lib -L/usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/../../.. -L/lib -L/usr/lib -v CMakeFiles/cmTC_e2e5c.dir/CMakeCCompilerABI.c.o -lgcc --push-state --as-needed -lgcc_s --pop-state -lc -lgcc --push-state --as-needed -lgcc_s --pop-state /usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/crtendS.o /usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/../../../../lib/crtn.o
+        GNU ld (GNU Binutils) 2.46
+        COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_e2e5c' '-mtune=generic' '-march=x86-64' '-dumpdir' 'cmTC_e2e5c.'
+        /usr/bin/cc  -v -Wl,-v CMakeFiles/cmTC_e2e5c.dir/CMakeCCompilerABI.c.o -o cmTC_e2e5c
+        make[1]: Leaving directory '/home/ashimashi/Desktop/chess++/chess-/build/CMakeFiles/CMakeScratch/TryCompile-sCKg7o'
         
       exitCode: 0
   -
@@ -1127,24 +1583,24 @@ events:
       Parsed C implicit link information:
         link line regex: [^( *|.*[/\\])(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)|CMAKE_LINK_STARTFILE-NOTFOUND|([^/\\]+-)?ld|collect2)[^/\\]*( |$)]
         linker tool regex: [^[ 	]*(->|"|[0-9]+>[ 	-]*Build:[ 	0-9]+ ms[ 	]*)?[ 	]*(([^"]*[/\\])?(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)))("|,| |$)]
-        ignore line: [Change Dir: '/home/ashimashi/Desktop/chess++/chess-/build/CMakeFiles/CMakeScratch/TryCompile-UAB719']
+        ignore line: [Change Dir: '/home/ashimashi/Desktop/chess++/chess-/build/CMakeFiles/CMakeScratch/TryCompile-sCKg7o']
         ignore line: []
-        ignore line: [Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/make -f Makefile cmTC_4ff27/fast]
-        ignore line: [/usr/bin/make  -f CMakeFiles/cmTC_4ff27.dir/build.make CMakeFiles/cmTC_4ff27.dir/build]
-        ignore line: [make[1]: Entering directory '/home/ashimashi/Desktop/chess++/chess-/build/CMakeFiles/CMakeScratch/TryCompile-UAB719']
-        ignore line: [Building C object CMakeFiles/cmTC_4ff27.dir/CMakeCCompilerABI.c.o]
-        ignore line: [/usr/bin/cc   -v -o CMakeFiles/cmTC_4ff27.dir/CMakeCCompilerABI.c.o -c /usr/share/cmake/Modules/CMakeCCompilerABI.c]
+        ignore line: [Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/make -f Makefile cmTC_e2e5c/fast]
+        ignore line: [/usr/bin/make  -f CMakeFiles/cmTC_e2e5c.dir/build.make CMakeFiles/cmTC_e2e5c.dir/build]
+        ignore line: [make[1]: Entering directory '/home/ashimashi/Desktop/chess++/chess-/build/CMakeFiles/CMakeScratch/TryCompile-sCKg7o']
+        ignore line: [Building C object CMakeFiles/cmTC_e2e5c.dir/CMakeCCompilerABI.c.o]
+        ignore line: [/usr/bin/cc   -v -o CMakeFiles/cmTC_e2e5c.dir/CMakeCCompilerABI.c.o -c /usr/share/cmake/Modules/CMakeCCompilerABI.c]
         ignore line: [Using built-in specs.]
         ignore line: [COLLECT_GCC=/usr/bin/cc]
         ignore line: [Target: x86_64-pc-linux-gnu]
         ignore line: [Configured with: /build/gcc/src/gcc/configure --enable-languages=ada c c++ d fortran go lto m2 objc obj-c++ rust cobol --enable-bootstrap --prefix=/usr --libdir=/usr/lib --libexecdir=/usr/lib --mandir=/usr/share/man --infodir=/usr/share/info --with-bugurl=https://gitlab.archlinux.org/archlinux/packaging/packages/gcc/-/issues --with-build-config=bootstrap-lto --with-linker-hash-style=gnu --with-system-zlib --enable-__cxa_atexit --enable-cet=auto --enable-checking=release --enable-clocale=gnu --enable-default-pie --enable-default-ssp --enable-gnu-indirect-function --enable-gnu-unique-object --enable-libstdcxx-backtrace --enable-link-serialization=1 --enable-linker-build-id --enable-lto --enable-multilib --enable-plugin --enable-shared --enable-threads=posix --disable-libssp --disable-libstdcxx-pch --disable-werror]
         ignore line: [Thread model: posix]
         ignore line: [Supported LTO compression algorithms: zlib zstd]
-        ignore line: [gcc version 15.2.1 20251112 (GCC) ]
-        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_4ff27.dir/CMakeCCompilerABI.c.o' '-c' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_4ff27.dir/']
-        ignore line: [ /usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/cc1 -quiet -v /usr/share/cmake/Modules/CMakeCCompilerABI.c -quiet -dumpdir CMakeFiles/cmTC_4ff27.dir/ -dumpbase CMakeCCompilerABI.c.c -dumpbase-ext .c -mtune=generic -march=x86-64 -version -o /tmp/ccE82wv2.s]
-        ignore line: [GNU C23 (GCC) version 15.2.1 20251112 (x86_64-pc-linux-gnu)]
-        ignore line: [	compiled by GNU C version 15.2.1 20251112  GMP version 6.3.0  MPFR version 4.2.2  MPC version 1.3.1  isl version isl-0.27-GMP]
+        ignore line: [gcc version 15.2.1 20260209 (GCC) ]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_e2e5c.dir/CMakeCCompilerABI.c.o' '-c' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_e2e5c.dir/']
+        ignore line: [ /usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/cc1 -quiet -v /usr/share/cmake/Modules/CMakeCCompilerABI.c -quiet -dumpdir CMakeFiles/cmTC_e2e5c.dir/ -dumpbase CMakeCCompilerABI.c.c -dumpbase-ext .c -mtune=generic -march=x86-64 -version -o /tmp/ccnnxEx2.s]
+        ignore line: [GNU C23 (GCC) version 15.2.1 20260209 (x86_64-pc-linux-gnu)]
+        ignore line: [	compiled by GNU C version 15.2.1 20260209  GMP version 6.3.0  MPFR version 4.2.2  MPC version 1.3.1  isl version isl-0.27-GMP]
         ignore line: []
         ignore line: [GGC heuristics: --param ggc-min-expand=100 --param ggc-min-heapsize=131072]
         ignore line: [ignoring nonexistent directory "/usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/../../../../x86_64-pc-linux-gnu/include"]
@@ -1155,15 +1611,15 @@ events:
         ignore line: [ /usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/include-fixed]
         ignore line: [ /usr/include]
         ignore line: [End of search list.]
-        ignore line: [Compiler executable checksum: e7e806b0d021308da32115a1780fef1e]
-        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_4ff27.dir/CMakeCCompilerABI.c.o' '-c' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_4ff27.dir/']
-        ignore line: [ as -v --64 -o CMakeFiles/cmTC_4ff27.dir/CMakeCCompilerABI.c.o /tmp/ccE82wv2.s]
-        ignore line: [GNU assembler version 2.45.1 (x86_64-pc-linux-gnu) using BFD version (GNU Binutils) 2.45.1]
+        ignore line: [Compiler executable checksum: 4a3176b8a5098bb872007d0a1d5e5fb3]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_e2e5c.dir/CMakeCCompilerABI.c.o' '-c' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_e2e5c.dir/']
+        ignore line: [ as -v --64 -o CMakeFiles/cmTC_e2e5c.dir/CMakeCCompilerABI.c.o /tmp/ccnnxEx2.s]
+        ignore line: [GNU assembler version 2.46 (x86_64-pc-linux-gnu) using BFD version (GNU Binutils) 2.46]
         ignore line: [COMPILER_PATH=/usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/:/usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/:/usr/lib/gcc/x86_64-pc-linux-gnu/:/usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/:/usr/lib/gcc/x86_64-pc-linux-gnu/]
         ignore line: [LIBRARY_PATH=/usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/:/usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/../../../../lib/:/lib/../lib/:/usr/lib/../lib/:/usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/../../../:/lib/:/usr/lib/]
-        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_4ff27.dir/CMakeCCompilerABI.c.o' '-c' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_4ff27.dir/CMakeCCompilerABI.c.']
-        ignore line: [Linking C executable cmTC_4ff27]
-        ignore line: [/usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_4ff27.dir/link.txt --verbose=1]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_e2e5c.dir/CMakeCCompilerABI.c.o' '-c' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_e2e5c.dir/CMakeCCompilerABI.c.']
+        ignore line: [Linking C executable cmTC_e2e5c]
+        ignore line: [/usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_e2e5c.dir/link.txt --verbose=1]
         ignore line: [Using built-in specs.]
         ignore line: [COLLECT_GCC=/usr/bin/cc]
         ignore line: [COLLECT_LTO_WRAPPER=/usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/lto-wrapper]
@@ -1171,16 +1627,16 @@ events:
         ignore line: [Configured with: /build/gcc/src/gcc/configure --enable-languages=ada c c++ d fortran go lto m2 objc obj-c++ rust cobol --enable-bootstrap --prefix=/usr --libdir=/usr/lib --libexecdir=/usr/lib --mandir=/usr/share/man --infodir=/usr/share/info --with-bugurl=https://gitlab.archlinux.org/archlinux/packaging/packages/gcc/-/issues --with-build-config=bootstrap-lto --with-linker-hash-style=gnu --with-system-zlib --enable-__cxa_atexit --enable-cet=auto --enable-checking=release --enable-clocale=gnu --enable-default-pie --enable-default-ssp --enable-gnu-indirect-function --enable-gnu-unique-object --enable-libstdcxx-backtrace --enable-link-serialization=1 --enable-linker-build-id --enable-lto --enable-multilib --enable-plugin --enable-shared --enable-threads=posix --disable-libssp --disable-libstdcxx-pch --disable-werror]
         ignore line: [Thread model: posix]
         ignore line: [Supported LTO compression algorithms: zlib zstd]
-        ignore line: [gcc version 15.2.1 20251112 (GCC) ]
+        ignore line: [gcc version 15.2.1 20260209 (GCC) ]
         ignore line: [COMPILER_PATH=/usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/:/usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/:/usr/lib/gcc/x86_64-pc-linux-gnu/:/usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/:/usr/lib/gcc/x86_64-pc-linux-gnu/]
         ignore line: [LIBRARY_PATH=/usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/:/usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/../../../../lib/:/lib/../lib/:/usr/lib/../lib/:/usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/../../../:/lib/:/usr/lib/]
-        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_4ff27' '-mtune=generic' '-march=x86-64' '-dumpdir' 'cmTC_4ff27.']
-        link line: [ /usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/collect2 -plugin /usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/liblto_plugin.so -plugin-opt=/usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/lto-wrapper -plugin-opt=-fresolution=/tmp/ccFjxqSG.res -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s --build-id --eh-frame-hdr --hash-style=gnu -m elf_x86_64 -dynamic-linker /lib64/ld-linux-x86-64.so.2 -pie -o cmTC_4ff27 /usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/../../../../lib/Scrt1.o /usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/../../../../lib/crti.o /usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/crtbeginS.o -L/usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1 -L/usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/../../../../lib -L/lib/../lib -L/usr/lib/../lib -L/usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/../../.. -L/lib -L/usr/lib -v CMakeFiles/cmTC_4ff27.dir/CMakeCCompilerABI.c.o -lgcc --push-state --as-needed -lgcc_s --pop-state -lc -lgcc --push-state --as-needed -lgcc_s --pop-state /usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/crtendS.o /usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/../../../../lib/crtn.o]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_e2e5c' '-mtune=generic' '-march=x86-64' '-dumpdir' 'cmTC_e2e5c.']
+        link line: [ /usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/collect2 -plugin /usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/liblto_plugin.so -plugin-opt=/usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/lto-wrapper -plugin-opt=-fresolution=/tmp/ccJHTlqE.res -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s --build-id --eh-frame-hdr --hash-style=gnu -m elf_x86_64 -dynamic-linker /lib64/ld-linux-x86-64.so.2 -pie -o cmTC_e2e5c /usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/../../../../lib/Scrt1.o /usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/../../../../lib/crti.o /usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/crtbeginS.o -L/usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1 -L/usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/../../../../lib -L/lib/../lib -L/usr/lib/../lib -L/usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/../../.. -L/lib -L/usr/lib -v CMakeFiles/cmTC_e2e5c.dir/CMakeCCompilerABI.c.o -lgcc --push-state --as-needed -lgcc_s --pop-state -lc -lgcc --push-state --as-needed -lgcc_s --pop-state /usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/crtendS.o /usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/../../../../lib/crtn.o]
           arg [/usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/collect2] ==> ignore
           arg [-plugin] ==> ignore
           arg [/usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/liblto_plugin.so] ==> ignore
           arg [-plugin-opt=/usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/lto-wrapper] ==> ignore
-          arg [-plugin-opt=-fresolution=/tmp/ccFjxqSG.res] ==> ignore
+          arg [-plugin-opt=-fresolution=/tmp/ccJHTlqE.res] ==> ignore
           arg [-plugin-opt=-pass-through=-lgcc] ==> ignore
           arg [-plugin-opt=-pass-through=-lgcc_s] ==> ignore
           arg [-plugin-opt=-pass-through=-lc] ==> ignore
@@ -1195,7 +1651,7 @@ events:
           arg [/lib64/ld-linux-x86-64.so.2] ==> ignore
           arg [-pie] ==> ignore
           arg [-o] ==> ignore
-          arg [cmTC_4ff27] ==> ignore
+          arg [cmTC_e2e5c] ==> ignore
           arg [/usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/../../../../lib/Scrt1.o] ==> obj [/usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/../../../../lib/Scrt1.o]
           arg [/usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/../../../../lib/crti.o] ==> obj [/usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/../../../../lib/crti.o]
           arg [/usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/crtbeginS.o] ==> obj [/usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/crtbeginS.o]
@@ -1207,7 +1663,7 @@ events:
           arg [-L/lib] ==> dir [/lib]
           arg [-L/usr/lib] ==> dir [/usr/lib]
           arg [-v] ==> ignore
-          arg [CMakeFiles/cmTC_4ff27.dir/CMakeCCompilerABI.c.o] ==> ignore
+          arg [CMakeFiles/cmTC_e2e5c.dir/CMakeCCompilerABI.c.o] ==> ignore
           arg [-lgcc] ==> lib [gcc]
           arg [--push-state] ==> ignore
           arg [--as-needed] ==> ignore
@@ -1221,8 +1677,8 @@ events:
           arg [--pop-state] ==> ignore
           arg [/usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/crtendS.o] ==> obj [/usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/crtendS.o]
           arg [/usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/../../../../lib/crtn.o] ==> obj [/usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/../../../../lib/crtn.o]
-        ignore line: [collect2 version 15.2.1 20251112]
-        ignore line: [/usr/bin/ld -plugin /usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/liblto_plugin.so -plugin-opt=/usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/lto-wrapper -plugin-opt=-fresolution=/tmp/ccFjxqSG.res -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s --build-id --eh-frame-hdr --hash-style=gnu -m elf_x86_64 -dynamic-linker /lib64/ld-linux-x86-64.so.2 -pie -o cmTC_4ff27 /usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/../../../../lib/Scrt1.o /usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/../../../../lib/crti.o /usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/crtbeginS.o -L/usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1 -L/usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/../../../../lib -L/lib/../lib -L/usr/lib/../lib -L/usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/../../.. -L/lib -L/usr/lib -v CMakeFiles/cmTC_4ff27.dir/CMakeCCompilerABI.c.o -lgcc --push-state --as-needed -lgcc_s --pop-state -lc -lgcc --push-state --as-needed -lgcc_s --pop-state /usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/crtendS.o /usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/../../../../lib/crtn.o]
+        ignore line: [collect2 version 15.2.1 20260209]
+        ignore line: [/usr/bin/ld -plugin /usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/liblto_plugin.so -plugin-opt=/usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/lto-wrapper -plugin-opt=-fresolution=/tmp/ccJHTlqE.res -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s --build-id --eh-frame-hdr --hash-style=gnu -m elf_x86_64 -dynamic-linker /lib64/ld-linux-x86-64.so.2 -pie -o cmTC_e2e5c /usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/../../../../lib/Scrt1.o /usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/../../../../lib/crti.o /usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/crtbeginS.o -L/usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1 -L/usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/../../../../lib -L/lib/../lib -L/usr/lib/../lib -L/usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/../../.. -L/lib -L/usr/lib -v CMakeFiles/cmTC_e2e5c.dir/CMakeCCompilerABI.c.o -lgcc --push-state --as-needed -lgcc_s --pop-state -lc -lgcc --push-state --as-needed -lgcc_s --pop-state /usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/crtendS.o /usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/../../../../lib/crtn.o]
         linker tool for 'C': /usr/bin/ld
         collapse obj [/usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/../../../../lib/Scrt1.o] ==> [/usr/lib/Scrt1.o]
         collapse obj [/usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/../../../../lib/crti.o] ==> [/usr/lib/crti.o]
@@ -1249,7 +1705,7 @@ events:
       - "CMakeLists.txt:2 (project)"
     message: |
       Running the C compiler's linker: "/usr/bin/ld" "-v"
-      GNU ld (GNU Binutils) 2.45.1
+      GNU ld (GNU Binutils) 2.46
   -
     kind: "try_compile-v1"
     backtrace:
@@ -1259,8 +1715,8 @@ events:
     checks:
       - "Detecting CXX compiler ABI info"
     directories:
-      source: "/home/ashimashi/Desktop/chess++/chess-/build/CMakeFiles/CMakeScratch/TryCompile-FbpCRu"
-      binary: "/home/ashimashi/Desktop/chess++/chess-/build/CMakeFiles/CMakeScratch/TryCompile-FbpCRu"
+      source: "/home/ashimashi/Desktop/chess++/chess-/build/CMakeFiles/CMakeScratch/TryCompile-oZq3KD"
+      binary: "/home/ashimashi/Desktop/chess++/chess-/build/CMakeFiles/CMakeScratch/TryCompile-oZq3KD"
     cmakeVariables:
       CMAKE_CXX_FLAGS: ""
       CMAKE_CXX_FLAGS_DEBUG: "-g"
@@ -1270,24 +1726,24 @@ events:
       variable: "CMAKE_CXX_ABI_COMPILED"
       cached: true
       stdout: |
-        Change Dir: '/home/ashimashi/Desktop/chess++/chess-/build/CMakeFiles/CMakeScratch/TryCompile-FbpCRu'
+        Change Dir: '/home/ashimashi/Desktop/chess++/chess-/build/CMakeFiles/CMakeScratch/TryCompile-oZq3KD'
         
-        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/make -f Makefile cmTC_faa01/fast
-        /usr/bin/make  -f CMakeFiles/cmTC_faa01.dir/build.make CMakeFiles/cmTC_faa01.dir/build
-        make[1]: Entering directory '/home/ashimashi/Desktop/chess++/chess-/build/CMakeFiles/CMakeScratch/TryCompile-FbpCRu'
-        Building CXX object CMakeFiles/cmTC_faa01.dir/CMakeCXXCompilerABI.cpp.o
-        /usr/bin/c++   -v -o CMakeFiles/cmTC_faa01.dir/CMakeCXXCompilerABI.cpp.o -c /usr/share/cmake/Modules/CMakeCXXCompilerABI.cpp
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/make -f Makefile cmTC_f1f14/fast
+        /usr/bin/make  -f CMakeFiles/cmTC_f1f14.dir/build.make CMakeFiles/cmTC_f1f14.dir/build
+        make[1]: Entering directory '/home/ashimashi/Desktop/chess++/chess-/build/CMakeFiles/CMakeScratch/TryCompile-oZq3KD'
+        Building CXX object CMakeFiles/cmTC_f1f14.dir/CMakeCXXCompilerABI.cpp.o
+        /usr/bin/c++   -v -o CMakeFiles/cmTC_f1f14.dir/CMakeCXXCompilerABI.cpp.o -c /usr/share/cmake/Modules/CMakeCXXCompilerABI.cpp
         Using built-in specs.
         COLLECT_GCC=/usr/bin/c++
         Target: x86_64-pc-linux-gnu
         Configured with: /build/gcc/src/gcc/configure --enable-languages=ada,c,c++,d,fortran,go,lto,m2,objc,obj-c++,rust,cobol --enable-bootstrap --prefix=/usr --libdir=/usr/lib --libexecdir=/usr/lib --mandir=/usr/share/man --infodir=/usr/share/info --with-bugurl=https://gitlab.archlinux.org/archlinux/packaging/packages/gcc/-/issues --with-build-config=bootstrap-lto --with-linker-hash-style=gnu --with-system-zlib --enable-__cxa_atexit --enable-cet=auto --enable-checking=release --enable-clocale=gnu --enable-default-pie --enable-default-ssp --enable-gnu-indirect-function --enable-gnu-unique-object --enable-libstdcxx-backtrace --enable-link-serialization=1 --enable-linker-build-id --enable-lto --enable-multilib --enable-plugin --enable-shared --enable-threads=posix --disable-libssp --disable-libstdcxx-pch --disable-werror
         Thread model: posix
         Supported LTO compression algorithms: zlib zstd
-        gcc version 15.2.1 20251112 (GCC) 
-        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_faa01.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_faa01.dir/'
-         /usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/cc1plus -quiet -v -D_GNU_SOURCE /usr/share/cmake/Modules/CMakeCXXCompilerABI.cpp -quiet -dumpdir CMakeFiles/cmTC_faa01.dir/ -dumpbase CMakeCXXCompilerABI.cpp.cpp -dumpbase-ext .cpp -mtune=generic -march=x86-64 -version -o /tmp/ccyPw8sn.s
-        GNU C++17 (GCC) version 15.2.1 20251112 (x86_64-pc-linux-gnu)
-        	compiled by GNU C version 15.2.1 20251112, GMP version 6.3.0, MPFR version 4.2.2, MPC version 1.3.1, isl version isl-0.27-GMP
+        gcc version 15.2.1 20260209 (GCC) 
+        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_f1f14.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_f1f14.dir/'
+         /usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/cc1plus -quiet -v -D_GNU_SOURCE /usr/share/cmake/Modules/CMakeCXXCompilerABI.cpp -quiet -dumpdir CMakeFiles/cmTC_f1f14.dir/ -dumpbase CMakeCXXCompilerABI.cpp.cpp -dumpbase-ext .cpp -mtune=generic -march=x86-64 -version -o /tmp/ccIdcFhT.s
+        GNU C++17 (GCC) version 15.2.1 20260209 (x86_64-pc-linux-gnu)
+        	compiled by GNU C version 15.2.1 20260209, GMP version 6.3.0, MPFR version 4.2.2, MPC version 1.3.1, isl version isl-0.27-GMP
         
         GGC heuristics: --param ggc-min-expand=100 --param ggc-min-heapsize=131072
         ignoring nonexistent directory "/usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/../../../../x86_64-pc-linux-gnu/include"
@@ -1301,15 +1757,15 @@ events:
          /usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/include-fixed
          /usr/include
         End of search list.
-        Compiler executable checksum: 4f062beaae229dc32234f13ba259a70e
-        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_faa01.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_faa01.dir/'
-         as -v --64 -o CMakeFiles/cmTC_faa01.dir/CMakeCXXCompilerABI.cpp.o /tmp/ccyPw8sn.s
-        GNU assembler version 2.45.1 (x86_64-pc-linux-gnu) using BFD version (GNU Binutils) 2.45.1
+        Compiler executable checksum: 5e3969de92aa3c12a625237f01b15b2f
+        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_f1f14.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_f1f14.dir/'
+         as -v --64 -o CMakeFiles/cmTC_f1f14.dir/CMakeCXXCompilerABI.cpp.o /tmp/ccIdcFhT.s
+        GNU assembler version 2.46 (x86_64-pc-linux-gnu) using BFD version (GNU Binutils) 2.46
         COMPILER_PATH=/usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/:/usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/:/usr/lib/gcc/x86_64-pc-linux-gnu/:/usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/:/usr/lib/gcc/x86_64-pc-linux-gnu/
         LIBRARY_PATH=/usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/:/usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/../../../../lib/:/lib/../lib/:/usr/lib/../lib/:/usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/../../../:/lib/:/usr/lib/
-        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_faa01.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_faa01.dir/CMakeCXXCompilerABI.cpp.'
-        Linking CXX executable cmTC_faa01
-        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_faa01.dir/link.txt --verbose=1
+        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_f1f14.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_f1f14.dir/CMakeCXXCompilerABI.cpp.'
+        Linking CXX executable cmTC_f1f14
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_f1f14.dir/link.txt --verbose=1
         Using built-in specs.
         COLLECT_GCC=/usr/bin/c++
         COLLECT_LTO_WRAPPER=/usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/lto-wrapper
@@ -1317,17 +1773,17 @@ events:
         Configured with: /build/gcc/src/gcc/configure --enable-languages=ada,c,c++,d,fortran,go,lto,m2,objc,obj-c++,rust,cobol --enable-bootstrap --prefix=/usr --libdir=/usr/lib --libexecdir=/usr/lib --mandir=/usr/share/man --infodir=/usr/share/info --with-bugurl=https://gitlab.archlinux.org/archlinux/packaging/packages/gcc/-/issues --with-build-config=bootstrap-lto --with-linker-hash-style=gnu --with-system-zlib --enable-__cxa_atexit --enable-cet=auto --enable-checking=release --enable-clocale=gnu --enable-default-pie --enable-default-ssp --enable-gnu-indirect-function --enable-gnu-unique-object --enable-libstdcxx-backtrace --enable-link-serialization=1 --enable-linker-build-id --enable-lto --enable-multilib --enable-plugin --enable-shared --enable-threads=posix --disable-libssp --disable-libstdcxx-pch --disable-werror
         Thread model: posix
         Supported LTO compression algorithms: zlib zstd
-        gcc version 15.2.1 20251112 (GCC) 
+        gcc version 15.2.1 20260209 (GCC) 
         COMPILER_PATH=/usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/:/usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/:/usr/lib/gcc/x86_64-pc-linux-gnu/:/usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/:/usr/lib/gcc/x86_64-pc-linux-gnu/
         LIBRARY_PATH=/usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/:/usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/../../../../lib/:/lib/../lib/:/usr/lib/../lib/:/usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/../../../:/lib/:/usr/lib/
-        COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_faa01' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'cmTC_faa01.'
-         /usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/collect2 -plugin /usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/liblto_plugin.so -plugin-opt=/usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/lto-wrapper -plugin-opt=-fresolution=/tmp/ccqwZxy9.res -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc --build-id --eh-frame-hdr --hash-style=gnu -m elf_x86_64 -dynamic-linker /lib64/ld-linux-x86-64.so.2 -pie -o cmTC_faa01 /usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/../../../../lib/Scrt1.o /usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/../../../../lib/crti.o /usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/crtbeginS.o -L/usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1 -L/usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/../../../../lib -L/lib/../lib -L/usr/lib/../lib -L/usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/../../.. -L/lib -L/usr/lib -v CMakeFiles/cmTC_faa01.dir/CMakeCXXCompilerABI.cpp.o -lstdc++ -lm -lgcc_s -lgcc -lc -lgcc_s -lgcc /usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/crtendS.o /usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/../../../../lib/crtn.o
-        collect2 version 15.2.1 20251112
-        /usr/bin/ld -plugin /usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/liblto_plugin.so -plugin-opt=/usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/lto-wrapper -plugin-opt=-fresolution=/tmp/ccqwZxy9.res -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc --build-id --eh-frame-hdr --hash-style=gnu -m elf_x86_64 -dynamic-linker /lib64/ld-linux-x86-64.so.2 -pie -o cmTC_faa01 /usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/../../../../lib/Scrt1.o /usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/../../../../lib/crti.o /usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/crtbeginS.o -L/usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1 -L/usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/../../../../lib -L/lib/../lib -L/usr/lib/../lib -L/usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/../../.. -L/lib -L/usr/lib -v CMakeFiles/cmTC_faa01.dir/CMakeCXXCompilerABI.cpp.o -lstdc++ -lm -lgcc_s -lgcc -lc -lgcc_s -lgcc /usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/crtendS.o /usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/../../../../lib/crtn.o
-        GNU ld (GNU Binutils) 2.45.1
-        COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_faa01' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'cmTC_faa01.'
-        /usr/bin/c++  -v -Wl,-v CMakeFiles/cmTC_faa01.dir/CMakeCXXCompilerABI.cpp.o -o cmTC_faa01
-        make[1]: Leaving directory '/home/ashimashi/Desktop/chess++/chess-/build/CMakeFiles/CMakeScratch/TryCompile-FbpCRu'
+        COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_f1f14' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'cmTC_f1f14.'
+         /usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/collect2 -plugin /usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/liblto_plugin.so -plugin-opt=/usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/lto-wrapper -plugin-opt=-fresolution=/tmp/ccvzQtjF.res -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc --build-id --eh-frame-hdr --hash-style=gnu -m elf_x86_64 -dynamic-linker /lib64/ld-linux-x86-64.so.2 -pie -o cmTC_f1f14 /usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/../../../../lib/Scrt1.o /usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/../../../../lib/crti.o /usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/crtbeginS.o -L/usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1 -L/usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/../../../../lib -L/lib/../lib -L/usr/lib/../lib -L/usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/../../.. -L/lib -L/usr/lib -v CMakeFiles/cmTC_f1f14.dir/CMakeCXXCompilerABI.cpp.o -lstdc++ -lm -lgcc_s -lgcc -lc -lgcc_s -lgcc /usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/crtendS.o /usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/../../../../lib/crtn.o
+        collect2 version 15.2.1 20260209
+        /usr/bin/ld -plugin /usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/liblto_plugin.so -plugin-opt=/usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/lto-wrapper -plugin-opt=-fresolution=/tmp/ccvzQtjF.res -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc --build-id --eh-frame-hdr --hash-style=gnu -m elf_x86_64 -dynamic-linker /lib64/ld-linux-x86-64.so.2 -pie -o cmTC_f1f14 /usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/../../../../lib/Scrt1.o /usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/../../../../lib/crti.o /usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/crtbeginS.o -L/usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1 -L/usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/../../../../lib -L/lib/../lib -L/usr/lib/../lib -L/usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/../../.. -L/lib -L/usr/lib -v CMakeFiles/cmTC_f1f14.dir/CMakeCXXCompilerABI.cpp.o -lstdc++ -lm -lgcc_s -lgcc -lc -lgcc_s -lgcc /usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/crtendS.o /usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/../../../../lib/crtn.o
+        GNU ld (GNU Binutils) 2.46
+        COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_f1f14' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'cmTC_f1f14.'
+        /usr/bin/c++  -v -Wl,-v CMakeFiles/cmTC_f1f14.dir/CMakeCXXCompilerABI.cpp.o -o cmTC_f1f14
+        make[1]: Leaving directory '/home/ashimashi/Desktop/chess++/chess-/build/CMakeFiles/CMakeScratch/TryCompile-oZq3KD'
         
       exitCode: 0
   -
@@ -1368,24 +1824,24 @@ events:
       Parsed CXX implicit link information:
         link line regex: [^( *|.*[/\\])(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)|CMAKE_LINK_STARTFILE-NOTFOUND|([^/\\]+-)?ld|collect2)[^/\\]*( |$)]
         linker tool regex: [^[ 	]*(->|"|[0-9]+>[ 	-]*Build:[ 	0-9]+ ms[ 	]*)?[ 	]*(([^"]*[/\\])?(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)))("|,| |$)]
-        ignore line: [Change Dir: '/home/ashimashi/Desktop/chess++/chess-/build/CMakeFiles/CMakeScratch/TryCompile-FbpCRu']
+        ignore line: [Change Dir: '/home/ashimashi/Desktop/chess++/chess-/build/CMakeFiles/CMakeScratch/TryCompile-oZq3KD']
         ignore line: []
-        ignore line: [Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/make -f Makefile cmTC_faa01/fast]
-        ignore line: [/usr/bin/make  -f CMakeFiles/cmTC_faa01.dir/build.make CMakeFiles/cmTC_faa01.dir/build]
-        ignore line: [make[1]: Entering directory '/home/ashimashi/Desktop/chess++/chess-/build/CMakeFiles/CMakeScratch/TryCompile-FbpCRu']
-        ignore line: [Building CXX object CMakeFiles/cmTC_faa01.dir/CMakeCXXCompilerABI.cpp.o]
-        ignore line: [/usr/bin/c++   -v -o CMakeFiles/cmTC_faa01.dir/CMakeCXXCompilerABI.cpp.o -c /usr/share/cmake/Modules/CMakeCXXCompilerABI.cpp]
+        ignore line: [Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/make -f Makefile cmTC_f1f14/fast]
+        ignore line: [/usr/bin/make  -f CMakeFiles/cmTC_f1f14.dir/build.make CMakeFiles/cmTC_f1f14.dir/build]
+        ignore line: [make[1]: Entering directory '/home/ashimashi/Desktop/chess++/chess-/build/CMakeFiles/CMakeScratch/TryCompile-oZq3KD']
+        ignore line: [Building CXX object CMakeFiles/cmTC_f1f14.dir/CMakeCXXCompilerABI.cpp.o]
+        ignore line: [/usr/bin/c++   -v -o CMakeFiles/cmTC_f1f14.dir/CMakeCXXCompilerABI.cpp.o -c /usr/share/cmake/Modules/CMakeCXXCompilerABI.cpp]
         ignore line: [Using built-in specs.]
         ignore line: [COLLECT_GCC=/usr/bin/c++]
         ignore line: [Target: x86_64-pc-linux-gnu]
         ignore line: [Configured with: /build/gcc/src/gcc/configure --enable-languages=ada c c++ d fortran go lto m2 objc obj-c++ rust cobol --enable-bootstrap --prefix=/usr --libdir=/usr/lib --libexecdir=/usr/lib --mandir=/usr/share/man --infodir=/usr/share/info --with-bugurl=https://gitlab.archlinux.org/archlinux/packaging/packages/gcc/-/issues --with-build-config=bootstrap-lto --with-linker-hash-style=gnu --with-system-zlib --enable-__cxa_atexit --enable-cet=auto --enable-checking=release --enable-clocale=gnu --enable-default-pie --enable-default-ssp --enable-gnu-indirect-function --enable-gnu-unique-object --enable-libstdcxx-backtrace --enable-link-serialization=1 --enable-linker-build-id --enable-lto --enable-multilib --enable-plugin --enable-shared --enable-threads=posix --disable-libssp --disable-libstdcxx-pch --disable-werror]
         ignore line: [Thread model: posix]
         ignore line: [Supported LTO compression algorithms: zlib zstd]
-        ignore line: [gcc version 15.2.1 20251112 (GCC) ]
-        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_faa01.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_faa01.dir/']
-        ignore line: [ /usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/cc1plus -quiet -v -D_GNU_SOURCE /usr/share/cmake/Modules/CMakeCXXCompilerABI.cpp -quiet -dumpdir CMakeFiles/cmTC_faa01.dir/ -dumpbase CMakeCXXCompilerABI.cpp.cpp -dumpbase-ext .cpp -mtune=generic -march=x86-64 -version -o /tmp/ccyPw8sn.s]
-        ignore line: [GNU C++17 (GCC) version 15.2.1 20251112 (x86_64-pc-linux-gnu)]
-        ignore line: [	compiled by GNU C version 15.2.1 20251112  GMP version 6.3.0  MPFR version 4.2.2  MPC version 1.3.1  isl version isl-0.27-GMP]
+        ignore line: [gcc version 15.2.1 20260209 (GCC) ]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_f1f14.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_f1f14.dir/']
+        ignore line: [ /usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/cc1plus -quiet -v -D_GNU_SOURCE /usr/share/cmake/Modules/CMakeCXXCompilerABI.cpp -quiet -dumpdir CMakeFiles/cmTC_f1f14.dir/ -dumpbase CMakeCXXCompilerABI.cpp.cpp -dumpbase-ext .cpp -mtune=generic -march=x86-64 -version -o /tmp/ccIdcFhT.s]
+        ignore line: [GNU C++17 (GCC) version 15.2.1 20260209 (x86_64-pc-linux-gnu)]
+        ignore line: [	compiled by GNU C version 15.2.1 20260209  GMP version 6.3.0  MPFR version 4.2.2  MPC version 1.3.1  isl version isl-0.27-GMP]
         ignore line: []
         ignore line: [GGC heuristics: --param ggc-min-expand=100 --param ggc-min-heapsize=131072]
         ignore line: [ignoring nonexistent directory "/usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/../../../../x86_64-pc-linux-gnu/include"]
@@ -1399,15 +1855,15 @@ events:
         ignore line: [ /usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/include-fixed]
         ignore line: [ /usr/include]
         ignore line: [End of search list.]
-        ignore line: [Compiler executable checksum: 4f062beaae229dc32234f13ba259a70e]
-        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_faa01.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_faa01.dir/']
-        ignore line: [ as -v --64 -o CMakeFiles/cmTC_faa01.dir/CMakeCXXCompilerABI.cpp.o /tmp/ccyPw8sn.s]
-        ignore line: [GNU assembler version 2.45.1 (x86_64-pc-linux-gnu) using BFD version (GNU Binutils) 2.45.1]
+        ignore line: [Compiler executable checksum: 5e3969de92aa3c12a625237f01b15b2f]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_f1f14.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_f1f14.dir/']
+        ignore line: [ as -v --64 -o CMakeFiles/cmTC_f1f14.dir/CMakeCXXCompilerABI.cpp.o /tmp/ccIdcFhT.s]
+        ignore line: [GNU assembler version 2.46 (x86_64-pc-linux-gnu) using BFD version (GNU Binutils) 2.46]
         ignore line: [COMPILER_PATH=/usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/:/usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/:/usr/lib/gcc/x86_64-pc-linux-gnu/:/usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/:/usr/lib/gcc/x86_64-pc-linux-gnu/]
         ignore line: [LIBRARY_PATH=/usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/:/usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/../../../../lib/:/lib/../lib/:/usr/lib/../lib/:/usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/../../../:/lib/:/usr/lib/]
-        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_faa01.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_faa01.dir/CMakeCXXCompilerABI.cpp.']
-        ignore line: [Linking CXX executable cmTC_faa01]
-        ignore line: [/usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_faa01.dir/link.txt --verbose=1]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_f1f14.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_f1f14.dir/CMakeCXXCompilerABI.cpp.']
+        ignore line: [Linking CXX executable cmTC_f1f14]
+        ignore line: [/usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_f1f14.dir/link.txt --verbose=1]
         ignore line: [Using built-in specs.]
         ignore line: [COLLECT_GCC=/usr/bin/c++]
         ignore line: [COLLECT_LTO_WRAPPER=/usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/lto-wrapper]
@@ -1415,16 +1871,16 @@ events:
         ignore line: [Configured with: /build/gcc/src/gcc/configure --enable-languages=ada c c++ d fortran go lto m2 objc obj-c++ rust cobol --enable-bootstrap --prefix=/usr --libdir=/usr/lib --libexecdir=/usr/lib --mandir=/usr/share/man --infodir=/usr/share/info --with-bugurl=https://gitlab.archlinux.org/archlinux/packaging/packages/gcc/-/issues --with-build-config=bootstrap-lto --with-linker-hash-style=gnu --with-system-zlib --enable-__cxa_atexit --enable-cet=auto --enable-checking=release --enable-clocale=gnu --enable-default-pie --enable-default-ssp --enable-gnu-indirect-function --enable-gnu-unique-object --enable-libstdcxx-backtrace --enable-link-serialization=1 --enable-linker-build-id --enable-lto --enable-multilib --enable-plugin --enable-shared --enable-threads=posix --disable-libssp --disable-libstdcxx-pch --disable-werror]
         ignore line: [Thread model: posix]
         ignore line: [Supported LTO compression algorithms: zlib zstd]
-        ignore line: [gcc version 15.2.1 20251112 (GCC) ]
+        ignore line: [gcc version 15.2.1 20260209 (GCC) ]
         ignore line: [COMPILER_PATH=/usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/:/usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/:/usr/lib/gcc/x86_64-pc-linux-gnu/:/usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/:/usr/lib/gcc/x86_64-pc-linux-gnu/]
         ignore line: [LIBRARY_PATH=/usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/:/usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/../../../../lib/:/lib/../lib/:/usr/lib/../lib/:/usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/../../../:/lib/:/usr/lib/]
-        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_faa01' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'cmTC_faa01.']
-        link line: [ /usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/collect2 -plugin /usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/liblto_plugin.so -plugin-opt=/usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/lto-wrapper -plugin-opt=-fresolution=/tmp/ccqwZxy9.res -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc --build-id --eh-frame-hdr --hash-style=gnu -m elf_x86_64 -dynamic-linker /lib64/ld-linux-x86-64.so.2 -pie -o cmTC_faa01 /usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/../../../../lib/Scrt1.o /usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/../../../../lib/crti.o /usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/crtbeginS.o -L/usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1 -L/usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/../../../../lib -L/lib/../lib -L/usr/lib/../lib -L/usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/../../.. -L/lib -L/usr/lib -v CMakeFiles/cmTC_faa01.dir/CMakeCXXCompilerABI.cpp.o -lstdc++ -lm -lgcc_s -lgcc -lc -lgcc_s -lgcc /usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/crtendS.o /usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/../../../../lib/crtn.o]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_f1f14' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'cmTC_f1f14.']
+        link line: [ /usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/collect2 -plugin /usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/liblto_plugin.so -plugin-opt=/usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/lto-wrapper -plugin-opt=-fresolution=/tmp/ccvzQtjF.res -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc --build-id --eh-frame-hdr --hash-style=gnu -m elf_x86_64 -dynamic-linker /lib64/ld-linux-x86-64.so.2 -pie -o cmTC_f1f14 /usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/../../../../lib/Scrt1.o /usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/../../../../lib/crti.o /usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/crtbeginS.o -L/usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1 -L/usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/../../../../lib -L/lib/../lib -L/usr/lib/../lib -L/usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/../../.. -L/lib -L/usr/lib -v CMakeFiles/cmTC_f1f14.dir/CMakeCXXCompilerABI.cpp.o -lstdc++ -lm -lgcc_s -lgcc -lc -lgcc_s -lgcc /usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/crtendS.o /usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/../../../../lib/crtn.o]
           arg [/usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/collect2] ==> ignore
           arg [-plugin] ==> ignore
           arg [/usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/liblto_plugin.so] ==> ignore
           arg [-plugin-opt=/usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/lto-wrapper] ==> ignore
-          arg [-plugin-opt=-fresolution=/tmp/ccqwZxy9.res] ==> ignore
+          arg [-plugin-opt=-fresolution=/tmp/ccvzQtjF.res] ==> ignore
           arg [-plugin-opt=-pass-through=-lgcc_s] ==> ignore
           arg [-plugin-opt=-pass-through=-lgcc] ==> ignore
           arg [-plugin-opt=-pass-through=-lc] ==> ignore
@@ -1439,7 +1895,7 @@ events:
           arg [/lib64/ld-linux-x86-64.so.2] ==> ignore
           arg [-pie] ==> ignore
           arg [-o] ==> ignore
-          arg [cmTC_faa01] ==> ignore
+          arg [cmTC_f1f14] ==> ignore
           arg [/usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/../../../../lib/Scrt1.o] ==> obj [/usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/../../../../lib/Scrt1.o]
           arg [/usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/../../../../lib/crti.o] ==> obj [/usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/../../../../lib/crti.o]
           arg [/usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/crtbeginS.o] ==> obj [/usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/crtbeginS.o]
@@ -1451,7 +1907,7 @@ events:
           arg [-L/lib] ==> dir [/lib]
           arg [-L/usr/lib] ==> dir [/usr/lib]
           arg [-v] ==> ignore
-          arg [CMakeFiles/cmTC_faa01.dir/CMakeCXXCompilerABI.cpp.o] ==> ignore
+          arg [CMakeFiles/cmTC_f1f14.dir/CMakeCXXCompilerABI.cpp.o] ==> ignore
           arg [-lstdc++] ==> lib [stdc++]
           arg [-lm] ==> lib [m]
           arg [-lgcc_s] ==> lib [gcc_s]
@@ -1461,8 +1917,8 @@ events:
           arg [-lgcc] ==> lib [gcc]
           arg [/usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/crtendS.o] ==> obj [/usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/crtendS.o]
           arg [/usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/../../../../lib/crtn.o] ==> obj [/usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/../../../../lib/crtn.o]
-        ignore line: [collect2 version 15.2.1 20251112]
-        ignore line: [/usr/bin/ld -plugin /usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/liblto_plugin.so -plugin-opt=/usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/lto-wrapper -plugin-opt=-fresolution=/tmp/ccqwZxy9.res -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc --build-id --eh-frame-hdr --hash-style=gnu -m elf_x86_64 -dynamic-linker /lib64/ld-linux-x86-64.so.2 -pie -o cmTC_faa01 /usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/../../../../lib/Scrt1.o /usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/../../../../lib/crti.o /usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/crtbeginS.o -L/usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1 -L/usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/../../../../lib -L/lib/../lib -L/usr/lib/../lib -L/usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/../../.. -L/lib -L/usr/lib -v CMakeFiles/cmTC_faa01.dir/CMakeCXXCompilerABI.cpp.o -lstdc++ -lm -lgcc_s -lgcc -lc -lgcc_s -lgcc /usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/crtendS.o /usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/../../../../lib/crtn.o]
+        ignore line: [collect2 version 15.2.1 20260209]
+        ignore line: [/usr/bin/ld -plugin /usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/liblto_plugin.so -plugin-opt=/usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/lto-wrapper -plugin-opt=-fresolution=/tmp/ccvzQtjF.res -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc --build-id --eh-frame-hdr --hash-style=gnu -m elf_x86_64 -dynamic-linker /lib64/ld-linux-x86-64.so.2 -pie -o cmTC_f1f14 /usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/../../../../lib/Scrt1.o /usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/../../../../lib/crti.o /usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/crtbeginS.o -L/usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1 -L/usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/../../../../lib -L/lib/../lib -L/usr/lib/../lib -L/usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/../../.. -L/lib -L/usr/lib -v CMakeFiles/cmTC_f1f14.dir/CMakeCXXCompilerABI.cpp.o -lstdc++ -lm -lgcc_s -lgcc -lc -lgcc_s -lgcc /usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/crtendS.o /usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/../../../../lib/crtn.o]
         linker tool for 'CXX': /usr/bin/ld
         collapse obj [/usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/../../../../lib/Scrt1.o] ==> [/usr/lib/Scrt1.o]
         collapse obj [/usr/lib/gcc/x86_64-pc-linux-gnu/15.2.1/../../../../lib/crti.o] ==> [/usr/lib/crti.o]
@@ -1489,5 +1945,5 @@ events:
       - "CMakeLists.txt:2 (project)"
     message: |
       Running the CXX compiler's linker: "/usr/bin/ld" "-v"
-      GNU ld (GNU Binutils) 2.45.1
+      GNU ld (GNU Binutils) 2.46
 ...
