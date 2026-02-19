@@ -152,6 +152,7 @@ bool Board::wouldBeInCheckAfterMove(const std::string& from, const std::string& 
     self->setPiece(to, captured);
 
     return in_check;
+
 }
 
 

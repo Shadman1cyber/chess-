@@ -39,7 +39,7 @@ void IO::displayBoard(const Board& board, const vector<string>& highlights, cons
         cout << RESET << "\n";
     }
 
-    cout << "\n     A  B  C  D  E  F  G  H\n\n";
+    cout << "      A    B    C    D    E    F    G    H\n\n";
 
     cout << WHITE_TEXT << player1 << RESET << "\n";
 
@@ -64,7 +64,7 @@ void IO::printCell(const Board& board,const string& pos,bool highlight,bool is_w
         else
             cout << BLACK_TEXT;
 
-        cout << " " << p->symbol()[0] << p->symbol()[1] << p->symbol()[2] << " ";
+        cout << " " << p->symbol()<< " ";
     } else {
         cout << "     ";
     }

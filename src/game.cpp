@@ -28,13 +28,13 @@
 	    board.remove_all();
 
 	    board.add_piece("A1", new Rook(true,"rw1"));
-	    board.add_piece("B1", new Knight(true,"knw1"));
+	    board.add_piece("B1", new Knight(true,"nw1"));
 	    board.add_piece("C1", new Bishop(true,"bw1"));
 	    // White Armored Queen instead of normal Queen
 	    board.add_piece("D1", new ArmoredQueen(true,"aqw"));
-	    board.add_piece("E1", new King(true,"kw"));
+	    board.add_piece("E1", new King(true,"kw "));
 	    board.add_piece("F1", new Bishop(true,"bw2"));
-	    board.add_piece("G1", new Knight(true,"knw2"));
+	    board.add_piece("G1", new Knight(true,"nw2"));
 	    board.add_piece("H1", new Rook(true,"rw2"));
 
 	    // White Joker pawn and SuperPawn among the pawns
@@ -48,16 +48,16 @@
 	    board.add_piece("H2", new Pawn(true,"hpw"));
 
 	    board.add_piece("A8", new Rook(false,"rb1"));
-	    board.add_piece("B8", new Knight(false,"knb1"));
+	    board.add_piece("B8", new Knight(false,"nb1"));
 	    board.add_piece("C8", new Bishop(false,"bb1"));
-	    board.add_piece("D8", new Queen(false,"qb"));
-	    board.add_piece("E8", new King(false,"kb"));
+	    board.add_piece("D8", new Queen(false,"qb "));
+	    board.add_piece("E8", new King(false,"kb "));
 	    board.add_piece("F8", new Bishop(false,"bb2"));
-	    board.add_piece("G8", new Knight(false,"knb2"));
+	    board.add_piece("G8", new Knight(false,"nb2"));
 	    board.add_piece("H8", new Rook(false,"rb2"));
 
 	    // One of black pawns is the Spy (hidden special piece for now)
-	    board.add_piece("A7", new Spy(false,"spy1"));
+	    board.add_piece("A7", new Spy(false,"spb"));
 	    board.add_piece("B7", new Pawn(false,"bpb"));
 	    board.add_piece("C7", new Pawn(false,"cpb"));
 	    board.add_piece("D7", new Pawn(false,"dpb"));
