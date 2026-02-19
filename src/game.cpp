@@ -472,7 +472,7 @@
 	        }
 
 	        // Check mission success: black queen gone
-	        if (board.find_by_piece("qb").empty()) {
+	        if (board.find_by_piece("qb ").empty()) {
 	            io.displayBoard(board, {}, player1.getName(), player2.getName(), white_turn);
 	            std::cout << "Mission accomplished! Black queen has been captured.\n";
 	            break;
